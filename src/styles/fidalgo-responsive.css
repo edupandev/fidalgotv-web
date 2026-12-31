@@ -1,0 +1,290 @@
+/* ==========================================================================
+   fidalGO TV — Camada Responsiva Unificada (Mobile, Tablet, Desktop e Smart TV)
+   ========================================================================== */
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Barra superior mobile: oculta em Desktop/Tablet/TV */
+.vn-topo-mobile,
+.vn-backdrop-mobile {
+  display: none;
+}
+
+/* ── TABLET (769px – 1024px): menu recolhido em trilho de ícones ── */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .vn.vn-com-menu body {
+    padding-left: 76px !important;
+  }
+
+  .vn-menu:not(.flutuante) {
+    width: 76px;
+    padding-left: 10px;
+    padding-right: 10px;
+    overflow: hidden;
+  }
+
+  .vn-menu:not(.flutuante):hover,
+  .vn-menu:not(.flutuante):focus-within {
+    width: 224px;
+    padding-left: 14px;
+    padding-right: 14px;
+    box-shadow: 12px 0 40px rgba(0, 0, 0, 0.55);
+  }
+
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-rotulo,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-marca-fidal,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-marca small,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-legenda,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-relogio,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-radio {
+    display: none;
+  }
+
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-marca {
+    padding: 0;
+    text-align: center;
+  }
+
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) nav button,
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-tema {
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+  }
+
+  .vn-menu:not(.flutuante):not(:hover):not(:focus-within) .vn-icone {
+    width: auto;
+  }
+}
+
+/* ── MOBILE (<= 768px): layout 100% fluido sem faixa lateral fixa ── */
+@media (max-width: 768px) {
+  .vn.vn-com-menu body,
+  .vn.vn-com-menu.vn-menu-recolhido body {
+    padding-left: 0 !important;
+    padding-top: 56px;
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+
+  body:has(.tv-page) {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* Header compacto de celular */
+  .vn-topo-mobile {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 56px;
+    z-index: 1080;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    background: rgba(8, 11, 18, 0.92);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .vn-topo-mobile-menu,
+  .vn-topo-mobile-acoes button {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: #F5F8FF;
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .vn-topo-mobile-acoes {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .vn-topo-mobile-acoes svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .vn-topo-mobile-marca {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #F5F8FF;
+    min-height: 40px;
+  }
+
+  .vn-topo-mobile-marca b {
+    color: #64D2FF;
+  }
+
+  .vn-topo-mobile-marca small {
+    margin-left: 4px;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background: rgba(100, 210, 255, 0.16);
+    color: #64D2FF;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+  }
+
+  /* Gaveta lateral off-canvas no celular */
+  .vn-backdrop-mobile {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1140;
+    background: rgba(0, 0, 0, 0.68);
+    backdrop-filter: blur(4px);
+  }
+
+  .vn-menu,
+  .vn-menu.recolhido,
+  .vn-menu.recolhido.aberto {
+    width: min(270px, 82vw) !important;
+    padding: 20px 14px calc(20px + env(safe-area-inset-bottom)) !important;
+    transform: translateX(-105%) !important;
+    z-index: 1150 !important;
+  }
+
+  .vn-menu.aberto-mobile {
+    transform: translateX(0) !important;
+    box-shadow: 16px 0 48px rgba(0, 0, 0, 0.75) !important;
+  }
+
+  .vn-menu.recolhido .vn-rotulo,
+  .vn-menu.recolhido .vn-marca-fidal,
+  .vn-menu.recolhido .vn-marca small,
+  .vn-menu.recolhido .vn-relogio {
+    display: inline !important;
+  }
+
+  .vn-menu.recolhido nav button {
+    justify-content: flex-start !important;
+    padding: 10px 14px !important;
+  }
+
+  /* Páginas, Hero e Fileiras no celular */
+  .vn .vn-pagina {
+    padding: 14px 14px 88px !important;
+  }
+
+  .vn .vn-fundo {
+    height: 340px !important;
+  }
+
+  .vn .vn-destaque {
+    min-height: 200px !important;
+    padding: 14px 0 18px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .vn .vn-destaque-texto {
+    max-width: 100% !important;
+  }
+
+  .vn .vn-destaque h1 {
+    font-size: clamp(1.55rem, 6.8vw, 2.1rem) !important;
+    line-height: 1.12 !important;
+  }
+
+  .vn .vn-destaque p {
+    font-size: 0.92rem !important;
+    -webkit-line-clamp: 2 !important;
+  }
+
+  .vn .vn-fileira-corpo {
+    padding: 0 !important;
+  }
+
+  .vn .vn-seta {
+    display: none !important;
+  }
+
+  .vn .vn-poster {
+    width: 126px !important;
+    margin-right: 12px !important;
+  }
+
+  .vn .vn-canal {
+    width: 236px !important;
+    height: 82px !important;
+    margin-right: 12px !important;
+  }
+
+  /* Catálogo VOD responsivo: 2 colunas no celular */
+  .vn .vod-catalog,
+  .vod-catalog {
+    padding-top: 8px !important;
+    padding-bottom: 92px !important;
+  }
+
+  .vod-destaque-topo {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 12px 14px 8px !important;
+  }
+
+  .vod-destaque-titulo {
+    font-size: 1.55rem !important;
+    white-space: normal !important;
+  }
+
+  .vod-sub-barra,
+  .vn .vod-sub-barra {
+    top: 60px !important;
+    margin: 8px 12px 14px !important;
+    padding: 8px 10px !important;
+    border-radius: 14px !important;
+  }
+
+  .vn .vod-fileira-header,
+  .vn .vod-fileira-trilho {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  .vn.vn-menu-recolhido .vod-modal-backdrop,
+  .vod-modal-backdrop {
+    padding-left: 0 !important;
+  }
+
+  /* Eventos esportivos em largura total no celular */
+  .ev-cartao {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Download page com espaço para barra mobile */
+  .app-download-page {
+    padding-top: 16px !important;
+    padding-bottom: 96px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .vod-grade,
+  .vod-grid,
+  .vod-posters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    padding-inline: 12px !important;
+  }
+}

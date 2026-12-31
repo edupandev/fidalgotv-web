@@ -1,0 +1,21 @@
+{
+  "versao": "1.4.0",
+  "notas": "Edição leve e acessível para idosos: abre direto nos canais sem configurar nada, letras grandes XL, 1 clique no OK abre tela cheia, troca de canal pelos números 0-9 e SportsHub brasileiro integrado.",
+  "arquivos": {
+    "tvbox": {
+      "nome": "fidalGO-TV.apk",
+      "url": "https://github.com/edupandev/fidalgotv-web/releases/latest/download/fidalGO-TV.apk",
+      "bytes": 28000000
+    },
+    "celular": {
+      "nome": "fidalGO-TV.apk",
+      "url": "https://github.com/edupandev/fidalgotv-web/releases/latest/download/fidalGO-TV.apk",
+      "bytes": 28000000
+    },
+    "webos": {
+      "nome": "br.com.fidalgo.tv_1.0.0_all.ipk",
+      "url": "https://github.com/edupandev/fidalgotv/releases/latest/download/br.com.fidalgo.tv_1.0.0_all.ipk",
+      "bytes": 2500000
+    }
+  }
+}

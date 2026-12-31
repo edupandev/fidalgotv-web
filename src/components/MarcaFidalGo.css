@@ -1,0 +1,31 @@
+.fidalgo-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", sans-serif;
+  letter-spacing: -0.024em;
+  line-height: 1;
+  user-select: none;
+}
+
+.fidalgo-emblema {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(161, 161, 170, 0.22) 50%, rgba(16, 16, 22, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.fidalgo-emblema svg { width: 62%; height: 62%; }
+
+.fidalgo-texto { display: inline-flex; align-items: baseline; font-size: 1.22rem; }
+.fidalgo-fidal { color: #FFFFFF; font-weight: 500; }
+.fidalgo-go {
+  background: linear-gradient(135deg, #A1A1AA 0%, #E4E4E7 50%, #71717A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-weight: 800;
+}

@@ -1,0 +1,28 @@
+# Dependências e builds
+node_modules/
+dist/
+dist-tv/
+build/
+.vercel/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Binários, chaves e backups
+*.apk
+*.ipk
+*.wgt
+*.dmg
+*.zip
+*.jks
+*.keystore
+*.bak*
+*.log
+ngrok.yml
+adb.exe
+node.exe
+ngrok.exe
+npm-done.txt
+vite-done.txt

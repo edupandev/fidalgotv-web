@@ -1,0 +1,418 @@
+/*
+ * Peças das telas do visual novo — baseado na edição TV do IPTVnator
+ * (apps/tv/src/theme.css: .page-backdrop, .hero, .rail, .poster-card,
+ * .channel-card, .empty; apps/tv/src/horizontal-rail.css).
+ * MIT License, Copyright (c) 2019-2026 4gray — ver LICENCA-IPTVNATOR.txt.
+ *
+ * Cores escritas por extenso (sem var()) de propósito: o Chromium 38 das TVs
+ * mais antigas não conhece variáveis CSS. Paleta: fundo #07080D, superfície
+ * #1A1C22, texto #F5F5F7, apagado #9096A5, destaque #64D2FF, linha #282C38.
+ * Medidas pensadas para 1920 px e encolhidas com vw em telas menores.
+ */
+
+/* ---------------- Página com fundo de cinema ---------------- */
+
+.vn .vn-pagina {
+  position: relative;
+  min-height: 100vh;
+  padding: 18px 20px 24px;
+  padding: clamp(18px, 1.7vw, 32px) clamp(20px, 2.9vw, 56px) clamp(24px, 2vw, 38px);
+  background:
+    radial-gradient(62% 48% at 14% -6%, rgba(31, 59, 209, 0.28), transparent 64%),
+    radial-gradient(50% 42% at 88% 8%, rgba(46, 168, 224, 0.16), transparent 60%),
+    #07080D;
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+/* Só as peças de conteúdo sobem acima do fundo: um `> *` aqui tirava o
+ * `position: fixed` do menu lateral e da abertura, que também são filhos. */
+.vn .vn-pagina > .vn-destaque,
+.vn .vn-pagina > .vn-fileira,
+.vn .vn-pagina > .vn-vazio,
+.vn .vn-pagina > .vn-conteudo { position: relative; z-index: 1; }
+.vn .vn-pagina > .vn-fundo { position: absolute; z-index: 0; }
+
+.vn .vn-fundo {
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 520px;
+  height: clamp(520px, 82vh, 880px);
+  pointer-events: none;
+  background:
+    radial-gradient(65% 75% at 78% 18%, rgba(46, 168, 224, 0.24), transparent 65%),
+    linear-gradient(135deg, rgba(31, 59, 209, 0.34), #07080D 80%);
+}
+.vn .vn-fundo img,
+.vn .vn-fundo-veu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.vn .vn-fundo img {
+  object-fit: cover;
+  object-position: center 20%;
+}
+.vn .vn-fundo-veu {
+  background:
+    linear-gradient(0deg, #07080D 0%, rgba(7, 8, 13, 0.88) 12%, rgba(7, 8, 13, 0) 64%),
+    linear-gradient(90deg, rgba(7, 8, 13, 0.96) 0%, rgba(7, 8, 13, 0.78) 33%, rgba(7, 8, 13, 0.18) 75%);
+}
+
+/* ---------------- Destaque do alto ---------------- */
+
+.vn .vn-destaque {
+  display: flex;
+  align-items: center;
+  min-height: 300px;
+  min-height: clamp(300px, 45vh, 490px);
+  padding: 24px 0 32px;
+  padding: clamp(24px, 4.8vh, 52px) 0 clamp(32px, 6.6vh, 72px);
+  margin-bottom: 20px;
+  margin-bottom: clamp(20px, 2.3vw, 44px);
+}
+.vn .vn-destaque-texto { max-width: clamp(420px, 33vw, 640px); }
+.vn .vn-chamada {
+  display: block;
+  margin-bottom: 12px;
+  margin-bottom: clamp(12px, 1vw, 20px);
+  color: #64D2FF;
+  font-size: 12px;
+  font-size: clamp(12px, 0.85vw, 16px);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.vn .vn-destaque h1 {
+  margin: 0 0 12px;
+  margin: 0 0 clamp(12px, 1vw, 20px);
+  max-width: 720px;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 40px;
+  font-size: clamp(40px, 3.6vw, 68px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  color: #F5F5F7;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vn .vn-destaque-linha {
+  display: block;
+  margin: 0 0 12px;
+  color: #9096A5;
+  font-size: 15px;
+  font-size: clamp(15px, 1.05vw, 20px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vn .vn-destaque p {
+  max-width: 550px;
+  margin: 0 0 16px;
+  margin: 0 0 clamp(16px, 1.3vw, 26px);
+  color: #C7CBD6;
+  font-size: 16px;
+  font-size: clamp(16px, 1.15vw, 22px);
+  line-height: 1.65;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------------- Botões ---------------- */
+
+.vn .vn-acoes { display: flex; flex-wrap: wrap; align-items: center; }
+.vn .vn-botao {
+  min-height: 44px;
+  min-height: clamp(44px, 2.9vw, 56px);
+  margin: 0 14px 8px 0;
+  padding: 10px 22px;
+  padding: clamp(10px, 0.75vw, 14px) clamp(20px, 1.4vw, 26px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #F5F5F7;
+  font-family: inherit;
+  font-size: 16px;
+  font-size: clamp(15px, 1.05vw, 19px);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.22s, box-shadow 0.22s;
+}
+.vn .vn-botao:hover { background: rgba(255, 255, 255, 0.14); transform: translateY(-2px); }
+.vn .vn-botao.principal {
+  background: #64D2FF;
+  color: #06222F;
+  border-color: transparent;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(100, 210, 255, 0.24);
+}
+.vn .vn-botao.principal:hover { background: #9BE3FF; }
+
+/* Foco do controle remoto e do teclado: o anel verde da edição TV. */
+.vn .vn-botao:focus,
+.vn .vn-ver-todos:focus,
+.vn .vn-poster:focus,
+.vn .vn-canal:focus,
+.vn .vn-botao.dpad-focused,
+.vn .vn-poster.dpad-focused,
+.vn .vn-canal.dpad-focused {
+  outline: 3px solid #64D2FF;
+  outline-offset: 4px;
+}
+
+/* ---------------- Fileiras ---------------- */
+
+.vn .vn-fileira { margin-bottom: clamp(24px, 2.3vw, 44px); }
+.vn .vn-fileira header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  margin-bottom: clamp(12px, 1.25vw, 24px);
+}
+.vn .vn-fileira h2 {
+  margin: 0;
+  color: #F5F5F7;
+  font-family: inherit;
+  font-size: 21px;
+  font-size: clamp(21px, 1.5vw, 29px);
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+.vn .vn-ver-todos {
+  min-height: 0;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #9096A5;
+  font-family: inherit;
+  font-size: 14px;
+  font-size: clamp(14px, 0.9vw, 17px);
+  cursor: pointer;
+}
+.vn .vn-ver-todos:hover { color: #64D2FF; background: #1A1C22; }
+
+.vn .vn-fileira-corpo {
+  position: relative;
+  min-width: 0;
+  padding: 0 32px;
+  padding: 0 clamp(32px, 2.5vw, 48px);
+}
+.vn .vn-trilho {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 7px 6px 16px;
+  margin: -7px -6px 0;
+  scrollbar-width: none;
+}
+.vn .vn-trilho::-webkit-scrollbar { display: none; height: 0; }
+
+.vn .vn-seta {
+  position: absolute;
+  top: 40%;
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  width: clamp(30px, 2.1vw, 40px);
+  min-height: 64px;
+  padding: 6px;
+  border: 0;
+  border-radius: 8px;
+  background: #1A1C22;
+  color: #F5F5F7;
+  cursor: pointer;
+}
+.vn .vn-seta:hover { background: #23262E; }
+.vn .vn-seta:disabled { opacity: 0.35; cursor: default; }
+.vn .vn-seta.esq { left: 0; }
+.vn .vn-seta.dir { right: 0; }
+
+/* ---------------- Pôster ---------------- */
+
+.vn .vn-poster {
+  display: block;
+  position: relative;
+  flex: none;
+  width: 132px;
+  width: clamp(132px, 10vw, 192px);
+  margin-right: 14px;
+  margin-right: clamp(14px, 1.25vw, 24px);
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: #F5F5F7;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.vn .vn-poster:hover { background: transparent; }
+.vn .vn-poster-arte {
+  display: block;
+  position: relative;
+  height: 0;
+  padding-top: 150%;
+  margin-bottom: 14px;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(145deg, #1F2538, #101218);
+}
+.vn .vn-poster-arte img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.vn .vn-poster-reserva {
+  position: absolute;
+  bottom: 44px;
+  left: 16px;
+  right: 12px;
+  color: #B3B7C2;
+  font: 22px/1.2 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+.vn .vn-poster-arte small {
+  position: absolute;
+  z-index: 2;
+  bottom: 14px;
+  left: 14px;
+  padding: 3px 6px;
+  background: rgba(7, 8, 13, 0.9);
+  color: #C7CBD6;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+.vn .vn-poster > strong {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 15px;
+  font-size: clamp(15px, 1.05vw, 20px);
+  font-weight: 500;
+}
+.vn .vn-apagado {
+  display: block;
+  margin-top: 8px;
+  color: #9096A5;
+  font-size: 13px;
+  font-size: clamp(13px, 0.8vw, 15px);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Barra de quanto já foi assistido / do programa no ar. */
+.vn .vn-progresso {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: #282C38;
+}
+.vn .vn-progresso b { display: block; height: 100%; background: #64D2FF; }
+
+/* ---------------- Cartão de canal ---------------- */
+
+.vn .vn-canal {
+  display: flex;
+  align-items: center;
+  flex: none;
+  position: relative;
+  width: 250px;
+  width: clamp(250px, 16.7vw, 320px);
+  height: 92px;
+  height: clamp(92px, 6vw, 116px);
+  margin-right: 14px;
+  margin-right: clamp(14px, 1.25vw, 24px);
+  padding: 12px;
+  padding: clamp(12px, 0.95vw, 18px);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  background: #1A1C22;
+  color: #F5F5F7;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, border-color 0.2s;
+}
+.vn .vn-canal:hover { background: #23262E; border-color: rgba(100, 210, 255, 0.45); transform: translateY(-2px); }
+.vn .vn-canal-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 48px;
+  width: clamp(48px, 3.3vw, 64px);
+  height: 48px;
+  height: clamp(48px, 3.3vw, 64px);
+  margin-right: 18px;
+  border-radius: 14px;
+  background: #0E0F13;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+.vn .vn-canal-logo img { max-width: 85%; max-height: 85%; object-fit: contain; }
+.vn .vn-canal-logo span { color: #64D2FF; font: 28px 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+.vn .vn-canal-texto { position: static; min-width: 0; }
+.vn .vn-canal strong {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 16px;
+  font-size: clamp(16px, 1.1vw, 21px);
+  font-weight: 500;
+}
+.vn .vn-canal small {
+  display: block;
+  margin-top: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #9096A5;
+  font-size: 13px;
+  font-size: clamp(13px, 0.8vw, 15px);
+}
+.vn .vn-ao-vivo {
+  margin-right: 8px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #64D2FF;
+  color: #06222F;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ---------------- Vazio ---------------- */
+
+.vn .vn-vazio {
+  margin: 35px 0;
+  padding: 55px 25px;
+  border: 1px solid #282C38;
+  color: #9096A5;
+  text-align: center;
+}
+.vn .vn-vazio h2 { color: #F5F5F7; font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 400; }

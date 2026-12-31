@@ -1,0 +1,73 @@
+/*
+ * Visual novo do FidalGO — baseado na edição TV do IPTVnator
+ * (https://github.com/4gray/iptvnator, apps/tv/src/theme.css).
+ * MIT License, Copyright (c) 2019-2026 4gray — ver LICENCA-IPTVNATOR.txt.
+ *
+ * Tudo aqui vale só com a chave ligada (classe `vn` no <html>, ver
+ * src/visual/preferencia.ts). Sem a chave, nenhuma regra deste arquivo casa.
+ */
+
+@import './tv.css';
+@import './vod.css';
+@import './ajustes.css';
+/* Tema claro (classe vn-claro): GERADO por scripts/gerar-tema-claro.mjs — rode de novo ao mudar o CSS escuro. */
+@import './tema-claro.css';
+/* Tema claro: ajustes à mão para fundos/textos das telas antigas (o gerador não os enxerga). */
+@import './tema-claro-extra.css';
+/* Fontes maiores em filmes/séries e busca na cor oposta do tema (à mão, fora do gerador). */
+@import './leitura.css';
+
+.vn {
+  --tv-bg: #07080D;
+  --tv-surface: #1A1C22;
+  --tv-surface-2: #23262E;
+  --tv-hover: #23262E;
+  --tv-ativo: #132B3A;
+  --tv-text: #F5F5F7;
+  --tv-muted: #9096A5;
+  --tv-accent: #64D2FF;
+  --tv-accent-texto: #06222F;
+  --tv-line: rgba(255, 255, 255, 0.14);
+  --tv-lake: #1F3BD1;
+  --tv-scroll-thumb: #3D4456;
+  --tv-titulo: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --tv-texto-fonte: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Largura do menu lateral: 230 px numa tela de 1920, um pouco menos em 1280. */
+  --vn-menu: 190px;
+  --vn-menu: clamp(190px, 12vw, 230px);
+  color-scheme: dark;
+}
+
+.vn body {
+  background: #07080D;
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  transition: padding-left 0.25s ease;
+}
+
+/* Menu lateral fixo na tela: o conteúdo começa depois dele. Na tela do
+ * player (/tv) o menu flutua por cima e a classe não entra. */
+.vn.vn-com-menu body {
+  /* Mesma largura do menu (menu-lateral.css .vn-menu). */
+  padding-left: 190px;
+  padding-left: clamp(190px, 12vw, 230px);
+}
+
+.vn ::-webkit-scrollbar { width: 12px; height: 12px; }
+.vn ::-webkit-scrollbar-track { background: #07080D; }
+.vn ::-webkit-scrollbar-thumb { background: #3D4456; border-radius: 6px; }
+
+/* ------------------------------------------------------------------
+ * Encaixe das telas que ainda não foram refeitas.
+ * Elas reservavam 76 px no topo para a barra antiga, que agora é o menu
+ * lateral. Sai daqui conforme cada tela ganhar o visual novo.
+ * ------------------------------------------------------------------ */
+.vn .tela-com-barra { padding-top: 32px; }
+.vn .vod-catalog { padding-top: 24px; background: #07080D; }
+.vn .vod-sub-barra { top: 12px; }
+.vn .vod-letras-barra { top: 78px; }
+.vn .multitela-moldura-mac { top: 16px; }
+.vn .live-multiscreen-bar { top: 16px; }
+.vn .movies-page.playing { padding-top: 0; }
+.vn.fidalgo-tv .tela-com-barra,
+.vn.fidalgo-tv .vod-catalog { padding-top: 32px !important; }

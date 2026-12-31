@@ -1,0 +1,123 @@
+/*
+ * Leitura mais fácil nas telas de filmes e séries (pedido do usuário, 10/11):
+ * fontes maiores e mais fortes na ficha do título (filme/série, episódios) e
+ * nos nomes do catálogo, e a barra de busca sempre na cor OPOSTA do tema
+ * (clara no escuro, escura no claro).
+ *
+ * Escrito à mão e FORA da lista do scripts/gerar-tema-claro.mjs: tem as duas
+ * variantes de tema explícitas (`.vn:not(.vn-claro)` e `.vn.vn-claro`). O
+ * gerador converteria a busca clara do tema escuro em clara também no claro.
+ * Cores por extenso (sem var()); reserva antes de cada clamp() (TV antiga).
+ */
+
+/* ================= Fontes da ficha do título ================= */
+
+.vn .vod-ficha-titulo {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  font-size: 44px !important;
+  font-size: clamp(44px, 3.3vw, 64px) !important;
+  font-weight: 400 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -1px;
+}
+.vn .vod-ficha-frase { font-size: 19px !important; font-size: clamp(19px, 1.15vw, 22px) !important; font-style: italic; }
+.vn .vod-selo,
+.vn .vod-ficha-tag-tipo,
+.vn .vod-selo-nota {
+  font-size: 16px !important;
+  font-size: clamp(16px, 0.95vw, 18px) !important;
+  font-weight: 600 !important;
+}
+.vn .vod-ficha-generos-linha { font-size: 17px !important; font-size: clamp(17px, 1vw, 19px) !important; font-weight: 500; }
+.vn .vod-ficha-sinopse {
+  font-size: 19px !important;
+  font-size: clamp(19px, 1.2vw, 22px) !important;
+  line-height: 1.65 !important;
+  max-width: 62ch;
+}
+.vn .vod-ficha-creditos,
+.vn .vod-ficha-elenco { font-size: 16px !important; font-size: clamp(16px, 0.95vw, 18px) !important; }
+.vn .vod-ficha-botoes button {
+  min-height: 52px;
+  font-size: 18px !important;
+  font-size: clamp(18px, 1.05vw, 20px) !important;
+  font-weight: 700 !important;
+}
+.vn .vod-episodios-cabecalho h3 { font-size: 28px !important; font-size: clamp(28px, 1.6vw, 32px) !important; }
+.vn .vod-pilulas-grupo button { font-size: 17px !important; font-size: clamp(17px, 1vw, 19px) !important; font-weight: 600 !important; }
+.vn .vod-ep-titulo { font-size: 19px !important; font-size: clamp(19px, 1.1vw, 21px) !important; font-weight: 600 !important; line-height: 1.3 !important; }
+.vn .vod-ep-sinopse { font-size: 16px !important; font-size: clamp(16px, 0.9vw, 17px) !important; line-height: 1.55 !important; }
+.vn .vod-ep-meta { font-size: 15px !important; font-weight: 500; }
+
+/* Nomes embaixo dos pôsteres do catálogo. */
+.vn .vod-card-poster strong,
+.vn .vod-card-titulo {
+  font-size: 17px !important;
+  font-size: clamp(17px, 1vw, 19px) !important;
+  font-weight: 600 !important;
+}
+
+/* Contraste maior nos textos secundários (eram apagados demais). */
+.vn:not(.vn-claro) .vod-ficha-sinopse,
+.vn:not(.vn-claro) .vod-ficha-frase,
+.vn:not(.vn-claro) .vod-ep-sinopse { color: #E5E7EF !important; }
+.vn:not(.vn-claro) .vod-ficha-generos-linha,
+.vn:not(.vn-claro) .vod-ficha-creditos,
+.vn:not(.vn-claro) .vod-ficha-elenco,
+.vn:not(.vn-claro) .vod-ep-meta { color: #C7CBD6 !important; }
+.vn.vn-claro .vod-ficha-sinopse,
+.vn.vn-claro .vod-ficha-frase,
+.vn.vn-claro .vod-ep-sinopse { color: #2b303a !important; }
+.vn.vn-claro .vod-ficha-generos-linha,
+.vn.vn-claro .vod-ficha-creditos,
+.vn.vn-claro .vod-ficha-elenco,
+.vn.vn-claro .vod-ep-meta { color: #3f4654 !important; }
+
+/* ================= Busca na cor oposta do tema ================= */
+/* Catálogo (.vod-sub-busca) e tela Buscar (.campo-busca). */
+
+/* Tema escuro → busca CLARA. */
+.vn:not(.vn-claro) .vod-sub-busca,
+.vn:not(.vn-claro) .campo-busca {
+  background: #f5f6f8 !important;
+  border: 1px solid #dcdfe5 !important;
+  color: #1a1d23 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
+}
+.vn:not(.vn-claro) .vod-sub-busca input,
+.vn:not(.vn-claro) .campo-busca input {
+  background: transparent !important;
+  color: #1a1d23 !important;
+  font-size: 17px !important;
+  font-weight: 500;
+}
+.vn:not(.vn-claro) .vod-sub-busca input::placeholder,
+.vn:not(.vn-claro) .campo-busca input::placeholder { color: #535d6d !important; opacity: 1; }
+.vn:not(.vn-claro) .vod-sub-busca svg,
+.vn:not(.vn-claro) .campo-busca svg { color: #0A6FA8 !important; stroke: #0A6FA8; }
+.vn:not(.vn-claro) .campo-busca button { color: #1a1d23 !important; background: #e3e6ec !important; }
+.vn:not(.vn-claro) .vod-sub-busca:focus-within,
+.vn:not(.vn-claro) .campo-busca:focus-within { border-color: #64D2FF !important; box-shadow: 0 0 0 3px rgba(100, 210, 255, 0.55) !important; }
+
+/* Tema claro → busca ESCURA. */
+.vn.vn-claro .vod-sub-busca,
+.vn.vn-claro .campo-busca {
+  background: #1A1C22 !important;
+  border: 1px solid #282C38 !important;
+  color: #F5F5F7 !important;
+  box-shadow: 0 6px 20px rgba(15, 20, 28, 0.25) !important;
+}
+.vn.vn-claro .vod-sub-busca input,
+.vn.vn-claro .campo-busca input {
+  background: transparent !important;
+  color: #F5F5F7 !important;
+  font-size: 17px !important;
+  font-weight: 500;
+}
+.vn.vn-claro .vod-sub-busca input::placeholder,
+.vn.vn-claro .campo-busca input::placeholder { color: #9096A5 !important; opacity: 1; }
+.vn.vn-claro .vod-sub-busca svg,
+.vn.vn-claro .campo-busca svg { color: #64D2FF !important; stroke: #64D2FF; }
+.vn.vn-claro .campo-busca button { color: #F5F5F7 !important; background: #23262E !important; }
+.vn.vn-claro .vod-sub-busca:focus-within,
+.vn.vn-claro .campo-busca:focus-within { border-color: #0A6FA8 !important; box-shadow: 0 0 0 3px rgba(10, 111, 168, 0.45) !important; }

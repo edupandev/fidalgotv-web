@@ -1,0 +1,117 @@
+/* ==========================================================================
+   fidalGO TV Focus & Clean Navigation Theme (Apple tvOS / ZenPlay style)
+   Zero blue bars, zero harsh cyan outlines, ultra-smooth GPU transitions.
+   ========================================================================== */
+
+/* Remove qualquer outline azul padrão de navegador / webOS WebKit */
+*, *:focus, *:focus-visible {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+  -webkit-focus-ring-color: transparent !important;
+}
+
+:focus-visible {
+  outline: none !important;
+}
+
+/* Foco D-Pad limpo com anel branco puro sutil e elevação suave (ZenPlay) */
+.dpad-focused,
+[data-focused="true"],
+.tv-focused,
+.focused {
+  outline: none !important;
+  border-color: rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 0 0 2.5px #ffffff, 0 8px 24px rgba(0, 0, 0, 0.8) !important;
+  z-index: 50 !important;
+  transform: scale(1.05) translateZ(0) !important;
+  transition: transform 0.15s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.15s ease-out !important;
+}
+
+/* Capas de filmes e séries: anel branco limpo e elevação suave */
+.cartao-capa.dpad-focused,
+.cartao-capa:focus-visible,
+.cartao-capa[data-focused="true"] {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.cartao-capa.dpad-focused .cartao-capa-img,
+.cartao-capa:focus-visible .cartao-capa-img,
+.cartao-capa[data-focused="true"] .cartao-capa-img,
+.movie-card.dpad-focused .movie-poster,
+.movie-card[data-focused="true"] .movie-poster {
+  transform: scale(1.06) translateY(-4px) translateZ(0) !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 3px #ffffff, 0 16px 36px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Cartões de canais ao vivo (ChannelCard) */
+.cartao-largo.dpad-focused,
+.cartao-largo:focus-visible,
+.channel-card.dpad-focused,
+.channel-card:focus,
+.channel-card:focus-visible,
+.channel-card.is-focused {
+  outline: none !important;
+  transform: scale(1.06) translateZ(0) !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 2.5px #ffffff, 0 10px 28px rgba(0, 0, 0, 0.9) !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.channel-card.is-playing {
+  border-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.dpad-focus-indicator {
+  border-radius: 16px !important;
+  display: none !important;
+}
+
+.dpad-focus-indicator .focus-ring {
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 2.5px #ffffff, 0 8px 24px rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Abas da barra superior */
+.barra-abas button.dpad-focused,
+.barra-abas button:focus-visible {
+  background: rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+  border-radius: 999px !important;
+  box-shadow: 0 0 0 2px #ffffff !important;
+}
+
+/* Botões gerais e de controle */
+button:focus,
+button:focus-visible {
+  outline: none !important;
+}
+
+/* ==========================================================================
+   SMART TV (Modo Otimizado): substitui o blur pesado por fundo sólido
+   .modo-tv = Tizen/webOS (Saimo)  |  .fidalgo-tv = APK fidalGO / Android TV
+   ========================================================================== */
+:is(.modo-tv, .fidalgo-tv) :is(
+  .barra-topo, .app-header, .navegacao-mobile, .vod-sub-barra, .vod-letras-barra,
+  .painel-de-canais-container, .sidebar, .glass-popup-menu, .video-glass-controlbar,
+  .settings-dropdown, .external-dropdown, .events-modal, .pin-modal, .download-card,
+  .toast, .campo-busca, .fileira-seta, .vod-fileira-seta, .vod-modal-backdrop,
+  .heroi-selos span, .cartao-no-ar, .painel-menu-contexto, .events-modal-overlay,
+  .pin-modal-backdrop, .cast-modal-overlay
+) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: rgba(12, 12, 16, 0.96) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+:is(.modo-tv, .fidalgo-tv) .fidalgo-emblema {
+  box-shadow: none;
+}
+
+:is(.modo-tv, .fidalgo-tv) .dpad-focused,
+:is(.modo-tv, .fidalgo-tv) .cartao-capa-img,
+:is(.modo-tv, .fidalgo-tv) .channel-card {
+  will-change: transform;
+}

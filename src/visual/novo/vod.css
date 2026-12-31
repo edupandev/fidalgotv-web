@@ -1,0 +1,420 @@
+/*
+ * Visual novo do FidalGO — Filmes, Séries e Detalhes de Episódios
+ * Baseado na edição TV do IPTVnator (apps/tv/src/theme.css: .detail-hero, .episode, .rich-episodes).
+ * MIT License, Copyright (c) 2019-2026 4gray — ver LICENCA-IPTVNATOR.txt.
+ *
+ * Cores escritas por extenso (sem var()) para compatibilidade estrita com Chromium 38+ em Smart TVs.
+ * Paleta: fundo #07080D, superfície #1A1C22, hover #23262E, ativo #132B3A,
+ * texto #F5F5F7, apagado #9096A5, destaque #64D2FF, linha #282C38.
+ */
+
+/* ------------------------------------------------------------------
+ * 1. CATÁLOGO GERAL (VOD)
+ * ------------------------------------------------------------------ */
+
+.vn .vod-catalog {
+  background: #07080D;
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.vn .vod-sub-barra {
+  background: #1A1C22;
+  border: 1px solid #282C38;
+  border-radius: 12px;
+}
+
+.vn .vod-sub-pill,
+.vn .vod-aba {
+  background: transparent;
+  color: #9096A5;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.vn .vod-sub-pill:hover,
+.vn .vod-aba:hover {
+  background: #23262E;
+  color: #F5F5F7;
+  border-color: #343948;
+}
+
+.vn .vod-sub-pill:focus,
+.vn .vod-sub-pill:focus-visible,
+.vn .vod-aba:focus {
+  border-color: #64D2FF;
+  background: #23262E;
+  color: #F5F5F7;
+  outline: 2px solid #64D2FF;
+}
+
+.vn .vod-sub-pill.ativa,
+.vn .vod-aba.ativa {
+  background: #132B3A !important;
+  border-color: #64D2FF !important;
+  color: #64D2FF !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+.vn .vod-destaque-titulo {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 400;
+  color: #F5F5F7;
+  letter-spacing: -1px;
+}
+
+.vn .vod-fileira-header h2 {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 26px;
+  font-size: clamp(22px, 1.8vw, 28px);
+  font-weight: 400;
+  color: #F5F5F7;
+}
+
+.vn .vod-fileira-header,
+.vn .vod-fileira-trilho {
+  padding-left: 28px;
+  padding-left: clamp(24px, 2.5vw, 48px);
+  padding-right: 28px;
+  padding-right: clamp(24px, 2.5vw, 48px);
+}
+
+.vn .vod-busca-input {
+  background: #101218;
+  border: 1px solid #282C38;
+  color: #F5F5F7;
+  border-radius: 8px;
+}
+
+.vn .vod-busca-input:focus {
+  border-color: #64D2FF;
+  background: #1A1C22;
+  outline: 2px solid rgba(100, 210, 255, 0.3);
+}
+
+.vn .vod-letras-barra {
+  background: #101218;
+  border-bottom: 1px solid #282C38;
+}
+
+.vn .vod-letra {
+  color: #9096A5;
+}
+
+.vn .vod-letra:hover {
+  color: #F5F5F7;
+}
+
+.vn .vod-letra:focus {
+  color: #64D2FF;
+  outline: 2px solid #64D2FF;
+}
+
+.vn .vod-letra.ativa {
+  color: #64D2FF;
+  border-bottom: 2px solid #64D2FF;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------
+ * 2. CARTÕES DE PÔSTER NA GRADE DO CATÁLOGO
+ * ------------------------------------------------------------------ */
+
+.vn .vod-card-poster {
+  background: transparent;
+}
+
+.vn .vod-card-poster-thumb {
+  background: #1A1C22;
+  border: 1px solid #282C38;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.vn .vod-card-poster:hover .vod-card-poster-thumb {
+  border-color: #343948;
+  transform: translateY(-4px);
+}
+
+.vn .vod-card-poster:focus .vod-card-poster-thumb,
+.vn .vod-card-poster.is-focused .vod-card-poster-thumb {
+  border: 2px solid #64D2FF;
+  outline: 2px solid #64D2FF;
+  outline-offset: 1px;
+  transform: scale(1.04);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 16px rgba(100, 210, 255, 0.3);
+}
+
+.vn .vod-card-poster-nome {
+  color: #F5F5F7;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.vn .vod-card-poster-ano {
+  color: #9096A5;
+  font-size: 13px;
+}
+
+.vn .vod-card-progresso {
+  background: #282C38;
+}
+
+.vn .vod-card-progresso > b {
+  background: #64D2FF;
+}
+
+.vn .vod-card-ver-todos-thumb {
+  background: #1A1C22;
+  border: 1px dashed #282C38;
+  border-radius: 8px;
+}
+
+.vn .vod-card-ver-todos:focus .vod-card-ver-todos-thumb {
+  border-color: #64D2FF;
+  outline: 2px solid #64D2FF;
+  background: #132B3A;
+}
+
+/* ------------------------------------------------------------------
+ * 3. MODAL DE DETALHES (FILMES & SÉRIES) — IPTVNATOR DETAIL HERO
+ * ------------------------------------------------------------------ */
+
+.vn .vod-modal-backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.vn .vod-modal-janela {
+  background: #1A1C22;
+  background: linear-gradient(135deg, #1F222A 0%, #1A1C22 40%, #07080D 100%);
+  border: 1px solid #282C38;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.9);
+  color: #F5F5F7;
+  border-radius: 16px;
+}
+
+.vn .vod-modal-backdrop-img-box {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.vn .vod-modal-veu {
+  background: linear-gradient(0deg, #1A1C22 0%, rgba(26, 28, 34, 0.8) 40%, transparent 100%);
+}
+
+.vn .vod-btn-fechar {
+  background: #101218;
+  border: 1px solid #282C38;
+  color: #9096A5;
+}
+
+.vn .vod-btn-fechar:hover,
+.vn .vod-btn-fechar:focus {
+  background: #23262E;
+  border-color: #64D2FF;
+  color: #64D2FF;
+  outline: 2px solid #64D2FF;
+}
+
+.vn .vod-modal-capa {
+  border: 1px solid #282C38;
+  border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75);
+}
+
+.vn .vod-modal-titulo {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #F5F5F7;
+  letter-spacing: -0.01em;
+}
+
+.vn .vod-modal-selo {
+  background: #101218;
+  border: 1px solid #282C38;
+  color: #9096A5;
+  border-radius: 20px;
+}
+
+.vn .vod-modal-selo.nota {
+  background: #132B3A;
+  border-color: #64D2FF;
+  color: #64D2FF;
+  font-weight: 700;
+}
+
+.vn .vod-modal-sinopse {
+  color: #C7CBD6;
+  line-height: 1.6;
+}
+
+.vn .vod-btn-play {
+  background: #64D2FF;
+  color: #06222F;
+  font-weight: 700;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 4px 16px rgba(100, 210, 255, 0.25);
+}
+
+.vn .vod-btn-play:hover,
+.vn .vod-btn-play:focus {
+  background: #9BE3FF;
+  transform: scale(1.02);
+  outline: 2px solid #64D2FF;
+  box-shadow: 0 6px 22px rgba(100, 210, 255, 0.4);
+}
+
+.vn .vod-btn-fav {
+  background: #101218;
+  border: 1px solid #282C38;
+  color: #F5F5F7;
+  border-radius: 8px;
+}
+
+.vn .vod-btn-fav:hover,
+.vn .vod-btn-fav:focus {
+  background: #23262E;
+  border-color: #64D2FF;
+  color: #64D2FF;
+  outline: 2px solid #64D2FF;
+}
+
+.vn .vod-btn-fav.ativo {
+  background: #132B3A;
+  border-color: #64D2FF;
+  color: #64D2FF;
+}
+
+/* ------------------------------------------------------------------
+ * 4. SELETOR DE TEMPORADAS & EPISÓDIOS (SÉRIES)
+ * ------------------------------------------------------------------ */
+
+.vn .vod-episodios-cabecalho h3 {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #F5F5F7;
+  font-size: 24px;
+}
+
+.vn .vod-episodios-cabecalho small {
+  color: #9096A5;
+}
+
+.vn .vod-pilula {
+  background: #101218;
+  border: 1px solid #282C38;
+  color: #9096A5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.vn .vod-pilula:hover {
+  background: #23262E;
+  color: #F5F5F7;
+  border-color: #343948;
+}
+
+.vn .vod-pilula:focus {
+  border-color: #64D2FF;
+  outline: 2px solid #64D2FF;
+  background: #23262E;
+  color: #F5F5F7;
+}
+
+.vn .vod-pilula.ativa {
+  background: #132B3A;
+  border: 1px solid #64D2FF;
+  color: #64D2FF;
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(100, 210, 255, 0.2);
+}
+
+.vn .vod-ep-card {
+  background: #1A1C22;
+  border: 1px solid #282C38;
+  border-radius: 10px;
+  padding: 10px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.vn .vod-ep-thumb {
+  background: #101218;
+  border-radius: 8px;
+  border: 1px solid #282C38;
+}
+
+.vn .vod-ep-numero-grande {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #64D2FF;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.vn .vod-ep-card:hover {
+  background: #23262E;
+  border-color: #343948;
+  transform: translateY(-2px);
+}
+
+.vn .vod-ep-card:focus,
+.vn .vod-ep-card.is-focused {
+  outline: 2px solid #64D2FF;
+  outline-offset: 1px;
+  background: #132B3A;
+  border-color: #64D2FF;
+  box-shadow: 0 0 16px rgba(100, 210, 255, 0.3);
+}
+
+.vn .vod-ep-card.destaque {
+  background: #163547;
+  border-color: #64D2FF;
+}
+
+.vn .vod-ep-card.destaque .vod-ep-thumb {
+  border-color: #64D2FF;
+}
+
+.vn .vod-ep-info strong {
+  color: #F5F5F7;
+  font-weight: 600;
+}
+
+.vn .vod-ep-info-desc {
+  color: #9096A5;
+  line-height: 1.4;
+}
+
+.vn .vod-ep-progresso > b {
+  background: #64D2FF;
+}
+
+/* ------------------------------------------------------------------
+ * 5. ELENCO / ATORES
+ * ------------------------------------------------------------------ */
+
+.vn .vod-atores-secao h3 {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #F5F5F7;
+}
+
+.vn .vod-ator-foto {
+  border: 1px solid #282C38;
+  background: #101218;
+}
+
+.vn .vod-ator-card:focus .vod-ator-foto {
+  border-color: #64D2FF;
+  outline: 2px solid #64D2FF;
+}
+
+.vn .vod-ator-nome {
+  color: #F5F5F7;
+  font-weight: 500;
+}
+
+.vn .vod-ator-papel {
+  color: #9096A5;
+}

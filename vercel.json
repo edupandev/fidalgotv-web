@@ -1,0 +1,42 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "redirects": [
+    {
+      "source": "/tvbox",
+      "destination": "https://github.com/edupandev/fidalgotv-web/releases/latest/download/fidalGO-TV.apk",
+      "permanent": false
+    },
+    {
+      "source": "/apk",
+      "destination": "https://github.com/edupandev/fidalgotv-web/releases/latest/download/fidalGO-TV.apk",
+      "permanent": false
+    },
+    {
+      "source": "/lg",
+      "destination": "https://github.com/edupandev/fidalgotv/releases/latest/download/br.com.fidalgo.tv_1.0.0_all.ipk",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, HEAD, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Range, Content-Type" }
+      ]
+    }
+  ],
+  "functions": {
+    "api/proxy.ts": { "maxDuration": 60 },
+    "api/channels.ts": { "maxDuration": 30 },
+    "api/events.ts": { "maxDuration": 20 },
+    "api/resolve-vod.ts": { "maxDuration": 15 }
+  }
+}

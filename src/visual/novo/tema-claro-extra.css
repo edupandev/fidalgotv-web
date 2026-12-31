@@ -1,0 +1,80 @@
+/*
+ * Tema claro — ajustes escritos À MÃO (o resto do claro é gerado em
+ * tema-claro.css por scripts/gerar-tema-claro.mjs).
+ *
+ * Aqui ficam os fundos e textos das telas antigas que o CSS antigo pinta
+ * escuro (fidalgo-theme.css é carregado por último e usa degradês), e que o
+ * gerador não enxerga porque não fazem parte do CSS do visual novo. Alguns
+ * precisam de !important para vencer aquele arquivo.
+ * Paleta clara do IPTVnator web (MIT, Copyright (c) 2019-2026 4gray).
+ */
+
+/* Fundo e texto base da página. */
+.vn.vn-claro body,
+.vn.vn-claro #root {
+  background: #f5f6f8 !important;
+  color: #1a1d23;
+}
+.vn.vn-claro .tela,
+.vn.vn-claro .page-container,
+.vn.vn-claro .movies-page,
+.vn.vn-claro .vod-catalog {
+  background: #f5f6f8 !important;
+  color: #1a1d23;
+}
+
+/* Topo do catálogo de filmes/séries: os véus sobre a imagem passam a clarear. */
+.vn.vn-claro .vod-fundo-destaque-veu-horiz {
+  background: linear-gradient(90deg, rgba(245, 246, 248, 0.97) 0%, rgba(245, 246, 248, 0.72) 45%, rgba(245, 246, 248, 0) 80%) !important;
+}
+.vn.vn-claro .vod-fundo-destaque-veu-vert {
+  background: linear-gradient(rgba(245, 246, 248, 0) 20%, rgba(245, 246, 248, 0.88) 60%, #f5f6f8 100%) !important;
+}
+/* Textos do catálogo eram brancos com sombra (feitos para fundo escuro). */
+.vn.vn-claro .vod-catalog h1,
+.vn.vn-claro .vod-catalog h2,
+.vn.vn-claro .vod-catalog h3,
+.vn.vn-claro .vod-destaque-sinopse,
+.vn.vn-claro .vod-card-poster,
+.vn.vn-claro .vod-card-poster strong,
+.vn.vn-claro .vod-card-poster span,
+.vn.vn-claro .vod-card-poster small {
+  text-shadow: none !important;
+}
+.vn.vn-claro .vod-catalog h1,
+.vn.vn-claro .vod-catalog h2,
+.vn.vn-claro .vod-catalog h3,
+.vn.vn-claro .vod-card-poster,
+.vn.vn-claro .vod-card-poster strong {
+  color: #1a1d23 !important;
+}
+.vn.vn-claro .vod-destaque-sinopse,
+.vn.vn-claro .vod-card-poster span,
+.vn.vn-claro .vod-card-poster small {
+  color: #4a5060 !important;
+}
+/* Ciano claro do visual antigo some no fundo claro: vai para o azul do tema. */
+.vn.vn-claro .vod-destaque-meta,
+.vn.vn-claro .vod-destaque-meta span,
+.vn.vn-claro .vod-sub-btn-modo {
+  color: #1d63e0 !important;
+}
+.vn.vn-claro .vod-fileira-seta {
+  background: #ffffff !important;
+  color: #1a1d23 !important;
+  border-color: #dcdfe5 !important;
+}
+.vn.vn-claro .vod-card-secao {
+  background: linear-gradient(135deg, #ffffff, #eef0f3) !important;
+  color: #1a1d23;
+}
+
+/* Logos de canal costumam ser brancos: no claro, a moldura do logo fica escura
+ * (como os cartões de canal de apps de TV), senão o logo some. */
+.vn.vn-claro .vn-canal-logo {
+  background: #23272f;
+}
+.vn.vn-claro .vn-canal-logo span { color: #ffffff; }
+
+/* Botão de tema no menu: numa linha só. */
+.vn-tema { white-space: nowrap; }

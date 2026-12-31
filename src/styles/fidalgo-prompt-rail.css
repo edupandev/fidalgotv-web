@@ -1,0 +1,8 @@
+/* fidalGO Prompt — Trilho Horizontal Rígido (Carousel): estrutura estrita, sem grelha vertical */
+.rail-container, .fileira-trilho, .vod-fileira-trilho, .vod-secoes-grid {
+  display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important;
+  overflow-x: auto !important; overflow-y: hidden !important; scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none; gap: 20px !important; padding: 20px 0 !important;
+}
+.rail-container::-webkit-scrollbar, .fileira-trilho::-webkit-scrollbar, .vod-fileira-trilho::-webkit-scrollbar, .vod-secoes-grid::-webkit-scrollbar { display: none !important; }
+.rail-container > *, .fileira-trilho > *, .vod-fileira-trilho > *, .vod-secoes-grid > * { flex: 0 0 auto !important; }

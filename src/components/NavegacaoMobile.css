@@ -1,0 +1,85 @@
+/* Barra inferior fixa no celular (5 itens equilibrados + safe-area). */
+.navegacao-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navegacao-mobile {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1050;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2px;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    background: rgba(8, 11, 18, 0.94);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .navegacao-mobile-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 52px;
+    min-width: 0;
+    padding: 4px 2px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: rgba(245, 248, 255, 0.56);
+    font: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color 0.16s ease, background 0.16s ease;
+  }
+
+  .navegacao-mobile-item span {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .navegacao-mobile-item svg {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+  }
+
+  .navegacao-mobile-item:active {
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  .navegacao-mobile-item.ativa {
+    color: #F5F8FF;
+    background: rgba(100, 210, 255, 0.1);
+  }
+
+  .navegacao-mobile-item.ativa svg {
+    color: #64D2FF;
+  }
+
+  body {
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+
+  body:has(.movie-player-overlay) .navegacao-mobile,
+  body:has(.tv-page.theater-mode) .navegacao-mobile,
+  body:has(:fullscreen) .navegacao-mobile {
+    display: none;
+  }
+
+  body:has(.movie-player-overlay),
+  body:has(.tv-page.theater-mode) {
+    padding-bottom: 0;
+  }
+}

@@ -1,0 +1,2808 @@
+# Catálogo oficial fidalGO / Saimo-TV (fonte: scrap-iptv -> EmbedCanais + EmbedTV)
+# Atualizado em 2026-11-19T01:03:04.845Z
+# Total de canais: 224
+
+canal: Aparecida
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/tvaparecida.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1a7c8f062020af2946765262673ffbb4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_aparecida
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Band SP
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/band.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsp/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e7adb72b74c49c75608bbf424032cc53/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_bandsp
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Cultura
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/cultura.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4466025a1e5e259b02481534e7666214/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cultura
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo AM
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c46fc5a1cd876fee625619f6ab22ebf5/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globoam
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo CE
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c3ccd9af9ff35769e44b9ce11ff012e3/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globoce
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo DF
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globodf/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/b628df614d20094041d722e9db272cf0/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globodf
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo ES
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/200271339634cee9a574d978bab8a630/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globoes
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo Espírito Santo
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/globo.webp
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globoes/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo GO
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/67827c9ea23da753507eb44971122285/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globogo
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo MG
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c75a2acc68d75a4b30dcdb7b3f04e91a/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globomg
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo Minas
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/globo.webp
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globomg/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo Novelas
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globonovelas.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2eb88d477c197cc819508efdf047362e/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globonovelas
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo PB
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5b3881daed49feffe5cf5ba8732460f9/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globopb
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo PE
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/134b46f7502cdb13376285a4ca151cbe/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globope
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo Porto Alegre
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/globo.webp
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globors/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo Rio
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/globo.webp
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globorj/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo RJ
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globorj.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e2a4aa6f2cf4946cd2eb1a5024a05a07/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globorj
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo RS
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ef89c6d958fa7ee4ffdc05df631e9cfa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globors
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo São Paulo
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/globo.webp
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globosp/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo SP
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/globosp.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e3168a633a673ef4e0a8c948afcee81c/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globosp
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record DF
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/record.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recorddf/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record Espírito Santo
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/record.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordes/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record Minas
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/record.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordmg/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record Rio
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/record.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordrj/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record São Paulo
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/record.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordsp/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: RedeTV!
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/redetv.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redetv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SBT Rio
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/sbtsp.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sbtrj/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SBT São Paulo
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/sbtsp.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sbtsp/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TV Cultura
+categoria: Canais Abertos
+logo: https://1.embedcanaisdetv.com/images/tvcultura.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvcultura/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TV Pai Eterno
+categoria: Canais Abertos
+logo: https://img.faz-o-eli.online/tvpaieterno.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bacd3b8cf4a9babaeedaa0de9987c928/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tvpaieterno
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Amazon Prime
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/amazonprimevideo.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Amazon Prime 02
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/amazonprimevideo.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo02/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Amazon Prime 03
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/amazonprimevideo.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo03/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Amazon Prime 04
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/amazonprimevideo.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo04/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Amazon Prime 05
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/amazonprimevideo.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo05/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 01
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv01/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 02
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv02/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 03
+categoria: Esportes
+logo: https://vipcanais.net/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv03/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 04
+categoria: Esportes
+logo: https://vipcanais.net/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv04/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 05
+categoria: Esportes
+logo: https://vipcanais.net/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv05/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Apple TV 06
+categoria: Esportes
+logo: https://vipcanais.net/images/appletv1.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv06/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Band Sports
+categoria: Esportes
+logo: https://img.faz-o-eli.online/bandsports.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsports/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fe771ab49de24d0f12e98cf6f9923741/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_bandsports
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Canal GOAT
+categoria: Esportes
+logo: https://vipcanais.net/images/canalgoat.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/canalgoat/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Canal Off
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/canaloff.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/canaloff/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazeTV 1
+categoria: Esportes
+logo: https://img.faz-o-eli.online/cazetv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/812be58e4a9939a953673eeb0003aeaa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_caze1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV 2
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7e11ed04980e13bf5231de3d23342b1d/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_caze2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV 3
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv3/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/9f2e02f7a02dc20d0a629d94d6133834/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_caze3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV 4
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv4/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV 5
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv5/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CazéTV 6
+categoria: Esportes
+logo: https://vipcanais.net/images/cazetv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv6/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Combate
+categoria: Esportes
+logo: https://img.faz-o-eli.online/combate.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/combate/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/6886b062de6cab297a47908f24a6e5c7/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_combate
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: DAZN
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/dazn.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/dazn/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney + 07
+categoria: Esportes
+logo: https://vipcanais.net/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus07/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney + 08
+categoria: Esportes
+logo: https://vipcanais.net/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus08/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney + 09
+categoria: Esportes
+logo: https://vipcanais.net/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus09/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney Plus 1
+categoria: Esportes
+logo: https://img.faz-o-eli.online/disneyplus.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4620d9a3e98c1a1a6c47562f29ad9f7f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_disneyplus1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney Plus 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/disneyplus.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0d2968e52302f81dd7e7ce88b9f3e7c2/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_disneyplus2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney Plus 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/disneyplus.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ec08232fdda36206d1cf2c20361bfbfa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_disneyplus3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+ 02
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus02/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+ 03
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus03/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+ 04
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus04/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+ 05
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus05/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Disney+ 06
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/disneyplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus06/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0c16ff856925e0325f4fd113c41d97e2/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn2.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8494e83ff2055a0893ece1386ab9af70/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn3.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn3/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/f6d303a69a97399278da006e121e0fa4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN 4
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn4.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn4/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/9b8d37bcc9b303db7537d32ce85c84e3/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN 5
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn5.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn5/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bccfc4a9c9130bc4b115ba6e3adcdc5b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn5
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: ESPN 6
+categoria: Esportes
+logo: https://img.faz-o-eli.online/espn6.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn6/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0b6bc39d8c4a527a1c4ce2c8908cdffc/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_espn6
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: GE TV
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/getv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/getv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max - 1
+categoria: Esportes
+logo: https://img.faz-o-eli.online/max.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ab6f764a9b348a2334c76673e4d48c7c/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_max1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max - 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/max.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/898a54c724c9f77cc2b77cd0e8037de2/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_max2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max - 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/max.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8b1e8cdd55a88832fd17c4d7dcb33154/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_max3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max 02
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max02/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max 03
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max03/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max 04
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max04/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max 05
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max05/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Max 06
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/max.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max06/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: N Sports
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/nsports.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/nsports/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Nosso Futebol
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/nossofutebol.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/nossofutebol/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount +
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount + 02
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus02/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount Plus
+categoria: Esportes
+logo: https://img.faz-o-eli.online/paramountplus.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/3419e4d93ebbe312c67316afb6c7e656/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_paramountplus
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount Plus 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/paramountplus.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2d7ec8e2eccabd67f087f91d14e6920a/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_paramountplus2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount+ 03
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus03/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount+ 04
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus04/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount+ 05
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus05/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount+ 06
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus06/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Paramount+ 07
+categoria: Esportes
+logo: https://vipcanais.net/images/paramountplus.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus07/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 1
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/81bb03ba0f70220ab328770bba265f7e/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/68698e3c4a20e9ab1a250af59203dad1/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere3/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/951246bb2857e3cf15a2b374fbe5146b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 4
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere4/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/f1ad7998c3ab3e0840cbdc5a82842f70/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 5
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere5/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7f18dde6fb861ee963f3e29d795bc206/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere5
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 6
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere6/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5615b793a82d700fda9c4dbb400bd05e/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere6
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 7
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere7/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/b751e318de8bce483b7ffd0af33b4c79/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere7
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere 8
+categoria: Esportes
+logo: https://img.faz-o-eli.online/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere8/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/af3a6a5db94e70305f6bb5a9c5c24562/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_premiere8
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Premiere Clubes
+categoria: Esportes
+logo: https://1.embedcanaisdetv.com/images/premiere.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiereclubes/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Prime Video
+categoria: Esportes
+logo: https://img.faz-o-eli.online/primevideo.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/40f1f2bfd95a7df2d443a6605ae25eae/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_primevideo
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Prime Video 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/primevideo.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/611254f479b36d399fa0da7f0b4c87e2/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_primevideo2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Prime Video 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/primevideo.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e7e27886b220f03d8ca47ae1f8b9ef34/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_primevideo3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Prime Video 4
+categoria: Esportes
+logo: https://img.faz-o-eli.online/primevideo.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/85ea02d3d760052a459e9ffe40c891cc/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_primevideo4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SporTV
+categoria: Esportes
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/b9eb143ee7647803d63145b53d1e0cd1/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportv
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SporTV 2
+categoria: Esportes
+logo: https://img.faz-o-eli.online/sportv2.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/87d48b870263f077ad71450011b34ca4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportv2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SporTV 3
+categoria: Esportes
+logo: https://img.faz-o-eli.online/sportv3.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv3/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/cfa7811073f45ebdfa864e569d9a469a/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportv3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Sportv 4
+categoria: Esportes
+logo: https://img.faz-o-eli.online/sportv4.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/692d92dd3191d26b2081f48b50b37482/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportv4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SportyNet
+categoria: Esportes
+logo: https://vipcanais.net/images/sportynet.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0b6a2cafce4d6a5475d7c60851f93e9b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportynet
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SportyNet +1
+categoria: Esportes
+logo: https://vipcanais.net/images/sportynet.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet1/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/09756e858d31da74379d6266925b7a18/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportynetplus1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SportyNet +2
+categoria: Esportes
+logo: https://vipcanais.net/images/sportynet.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c28eb86434c02152fe5ad0e4979b8509/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportynetplus2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SportyNet +3
+categoria: Esportes
+logo: https://vipcanais.net/images/sportynet.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet3/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/778f5464b7235ef3df1484efe67aaa18/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sportynetplus3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TNT
+categoria: Esportes
+logo: https://img.faz-o-eli.online/tnt.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tnt/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1495ff8ed8b8bb611564ae5e7fc9902a/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tnt
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: UFC Fight Pass
+categoria: Esportes
+logo: https://img.faz-o-eli.online/ufcfightpass.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/536f15753a6b881b4033044136e922e9/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_ufcfightpass
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Xsports
+categoria: Esportes
+logo: https://img.faz-o-eli.online/xsports.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/xsports/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/a07fa4ab49179e84533223a9623843e3/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_xsports
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A&E
+categoria: Filmes e Séries
+logo: https://1.embedcanaisdetv.com/images/aee.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/aee/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: AE
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/ae.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d69551a0083707369fc7430865dda310/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_ae
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: AMC
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/amc.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amc/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/6a46fdf310248b158c41b0ddcee89e05/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_amc
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: AMC Séries
+categoria: Filmes e Séries
+logo: https://vipcanais.net/images/amcseries.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amcseries/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: AXN
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/axn.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/axn/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/387721789d4e4299996f335568eadd12/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_axn
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Cinemax
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/cinemax.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cinemax/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/a41a1df55c91664e0076e784aa5d7b92/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cinemax
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globoplay Novelas
+categoria: Filmes e Séries
+logo: https://1.embedcanaisdetv.com/images/globoplaynovelas.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globoplaynovelas/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbo.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbo/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bbbc5ae0709ba72f9e1d7efe2117f216/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hbo
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO 2
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbo2.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbo2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4b6e8d00afc6e347e021150934b91ef7/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hbo2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Family
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbofamily.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbofamily/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/18216ef1d149a578bbc2f25ea98adb80/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hbofamily
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Mundi
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbomundi.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbomundi/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c0388c4f2d9a983fe289c2bc5d1c2c59/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hbomundi
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Plus
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hboplus.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hboplus/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4331ce90435b3d2afe6ba5ec09a7dbdd/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hboplus
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Pop
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hbopop.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbopop/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4f7b23874a22340fe13813a20be75e9f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hbopop
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Signature
+categoria: Filmes e Séries
+logo: https://1.embedcanaisdetv.com/images/hbosignature.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbosignature/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HBO Xtreme
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hboxtreme.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hboxtreme/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ef021ec5a7baa8cae4c075bddd04171c/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hboxtreme
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: HGTV
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/hgtv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8b66cc4a044396f1dbe38906f480217d/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_hgtv
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Megapix
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/megapix.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/megapix/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/65f374b8aab9a016db4cfee21aa04d27/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_megapix
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: OFF
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/off.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/688262ceb45a0e49bcd2d6e0646d4ab6/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_off
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Sony Channel
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/sonychannel.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sonychannel/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/44b36a7378f69cfdde8b79d07cd0ded4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sonychannel
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Space
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/space.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/space/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/023929c2aca866154e20ce15900acad7/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_space
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Star Channel
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/starchannel.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/880310134814dd95c5486214843f262d/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_starchannel
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Studio Universal
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/studiouniversal.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/studiouniversal/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0e11941b9d945c8d4b20afb40859ce3e/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_studiouniversal
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TCM
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/tcm.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/90f27588b1e327cf141d3507c3c7ca98/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tcm
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Action
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecineaction.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcaction/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/3b9d79008100181463530bfa1e0f4baa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecineaction
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Cult
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecinecult.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tccult/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/85e2da53d3c47f5f86efa3cd2686fe37/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecinecult
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Fun
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecinefun.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcfun/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/31a03a5009b41d2af7efa4dd2b49e82b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecinefun
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Pipoca
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecinepipoca.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcpipoca/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5e989dc83b675423f35108600c8b304c/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecinepipoca
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Premium
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecinepremium.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcpremium/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/f2c6ce58a8f3e3d0f6419f1f7290f592/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecinepremium
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Telecine Touch
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/telecinetouch.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tctouch/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/cebd6ae17b2197bc71efc286fe5a4ab4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_telecinetouch
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TLC
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/tlc.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/6f30bf4a9f11e57665070348f74ef468/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tlc
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TNT Novelas
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/tntnovelas.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tntnovelas/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/90d9faea0c9889ce7ecf69f49dcababb/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tntnovelas
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TNT Series
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/tntseries.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tntseries/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/857ac4793aa9bd45005f317962ae7c29/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_tntseries
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Universal
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/universaltv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/29fbc6341bebc797e94d06f000853ae8/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_universaltv
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Universal TV
+categoria: Filmes e Séries
+logo: https://1.embedcanaisdetv.com/images/universaltv.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/universaltv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: USA
+categoria: Filmes e Séries
+logo: https://vipcanais.net/images/usa.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/usa/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Warner Channel
+categoria: Filmes e Séries
+logo: https://1.embedcanaisdetv.com/images/warnertv.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/warner/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Warnerchannel
+categoria: Filmes e Séries
+logo: https://img.faz-o-eli.online/warnerchannel.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/415d82dfc9520fdcc50794418e630265/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_warnerchannel
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Chaves
+categoria: Infantil
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7d2636aacb1ee7992a85905558750c6f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_chaves
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Dragon Ball Z
+categoria: Infantil
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/169dbfd5ca017552a64eeaea4fd3e3ea/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_dragonball
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Naruto Clássico
+categoria: Infantil
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2bcb224bbedf88561540ca27cce87b37/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_naruto
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Os Simpsons
+categoria: Infantil
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5a559efcc8c195e9e6c2e00fe605e5e1/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_simpsons
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Pica Pau
+categoria: Infantil
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/f81df0f292561afef01f55f24ff0b2c7/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_picapau
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Cartoon Network
+categoria: Infantil
+logo: https://img.faz-o-eli.online/cartoonnetwork.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cartoonnetwork/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c92dc17a1e2d94c6606462350c8c9c35/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cartoonnetwork
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Cartoonito
+categoria: Infantil
+logo: https://img.faz-o-eli.online/cartoonito.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cartoonito/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2d1e79f96215810a48cf84a37e708bfa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cartoonito
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Kids
+categoria: Infantil
+logo: https://img.faz-o-eli.online/discoverykids.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverykids/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5ef13406f2f9ab7c9a06e45a6e10ef58/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoverykids
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Gloob
+categoria: Infantil
+logo: https://img.faz-o-eli.online/gloob.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gloob/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/19fb2da98858df513ba1353009796696/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_gloob
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Gloobinho
+categoria: Infantil
+logo: https://1.embedcanaisdetv.com/images/gloobinho.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gloobinho/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Tooncast
+categoria: Infantil
+logo: https://1.embedcanaisdetv.com/images/tooncast.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tooncast/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TV Ra Tim Bum
+categoria: Infantil
+logo: https://vipcanais.net/images/tvratimbum.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvratimbum/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery H&H
+categoria: Documentários
+logo: https://img.faz-o-eli.online/discoveryhh.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7d613bfc58d9d7c57241c10966e6fdd4/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoveryhh
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery ID
+categoria: Documentários
+logo: https://img.faz-o-eli.online/discoverychannel.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/242ff3a1f59c0486d0d32017958bb6cf/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoveryid
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Band News
+categoria: Notícias
+logo: https://img.faz-o-eli.online/bandnews.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1120dd24751188ba379fcf124e980d18/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_bandnews
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Band RJ
+categoria: Notícias
+logo: https://img.faz-o-eli.online/band.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bf22e27fc9427dce02c5a6996215db69/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_bandrj
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: BandNews
+categoria: Notícias
+logo: https://1.embedcanaisdetv.com/images/bandnews.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandnews/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: CNN Brasil
+categoria: Notícias
+logo: https://img.faz-o-eli.online/cnnbrasil.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cnnbrasil/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1abef4d2b73358ed8d68816702e75810/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cnnbrasil
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Globo News
+categoria: Notícias
+logo: https://img.faz-o-eli.online/globonews.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d356c7990ac7303b8064a029f6ed5cde/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_globonews
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: GloboNews
+categoria: Notícias
+logo: https://1.embedcanaisdetv.com/images/globonews.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globonews/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Jovem Pan News
+categoria: Notícias
+logo: https://1.embedcanaisdetv.com/images/jovempannews.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/jovempannews/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record GO
+categoria: Notícias
+logo: https://img.faz-o-eli.online/record.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/174e36debb6137f3c2785799b2e71632/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_recordgo
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record MG
+categoria: Notícias
+logo: https://img.faz-o-eli.online/record.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/660f09650587d207c086b58cb7be5169/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_recordmg
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record News
+categoria: Notícias
+logo: https://1.embedcanaisdetv.com/images/recordnews.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordnews/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record RJ
+categoria: Notícias
+logo: https://img.faz-o-eli.online/record.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/94d7e43f7cf3d81156628bdd313dc6a8/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_recordrj
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Record SP
+categoria: Notícias
+logo: https://img.faz-o-eli.online/record.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/86a9df8bc1727b618ea30b48dc119ddb/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_recordsp
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SBT RJ
+categoria: Notícias
+logo: https://img.faz-o-eli.online/sbt.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/46198cadfe35fc0b5160bbdbd82c23d0/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sbtrj
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: SBT SP
+categoria: Notícias
+logo: https://img.faz-o-eli.online/sbt.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/84508553febf254a0def3232ed333434/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_sbtsp
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Friends
+categoria: Variedades
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/9c29104993542931268978275c34a988/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_friends
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: 24H Todo Mundo Odeia o Cris
+categoria: Variedades
+logo: https://img.faz-o-eli.online/24h.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c667cdee31776c5e240e4bd823922836/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_24h_odeiachris
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Adult Swim
+categoria: Variedades
+logo: https://img.faz-o-eli.online/adultswim.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/adultswim/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fae61b811b7155f6c56611cc71131193/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_adultswim
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Animal Planet
+categoria: Variedades
+logo: https://img.faz-o-eli.online/animalplanet.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/animalplanet/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7200b785a4804e1eaf12444d69c94729/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_animalplanet
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Channel
+categoria: Variedades
+logo: https://img.faz-o-eli.online/discoverychannel.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverychannel/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/90ca0e987c415ac42fee175e1bf6ad1b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoverychannel
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Home & Health
+categoria: Variedades
+logo: https://1.embedcanaisdetv.com/images/discoveryhh.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryhh/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Science
+categoria: Variedades
+logo: https://img.faz-o-eli.online/discoveryscience.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryscience/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/41ba4e4f5de84d19de38fac592d78db0/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoveryscience
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Theater
+categoria: Variedades
+logo: https://img.faz-o-eli.online/discoverytheater.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverytheater/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/65253396e28396f3f9737fca55e384fa/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoverytheather
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery Turbo
+categoria: Variedades
+logo: https://img.faz-o-eli.online/discoveryturbo.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryturbo/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5350e3e5f3688565dff63a6f5ba4cc82/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoveryturbo
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Discovery World
+categoria: Variedades
+logo: https://img.faz-o-eli.online/discoveryworld.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryworld/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d9654e4d89a709f5ae26b98a595e6a6e/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_discoveryworld
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Food Network
+categoria: Variedades
+logo: https://img.faz-o-eli.online/foodnetwork.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/foodnetwork/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e4807a18dc441d2e250cde784f68d732/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_foodnetwork
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: GNT
+categoria: Variedades
+logo: https://img.faz-o-eli.online/gnt.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gnt/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/764ad460c4c66e06be8bffead0105beb/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_gnt
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: History
+categoria: Variedades
+logo: https://img.faz-o-eli.online/history.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/history/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/445fffa8e59a113f1555a47ab124cd9b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_history
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: History 2
+categoria: Variedades
+logo: https://img.faz-o-eli.online/history2.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/history2/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/cccc3d09d702e2962b87d73598974af1/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_history2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Investigation Discovery
+categoria: Variedades
+logo: https://1.embedcanaisdetv.com/images/discoveryid.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryid/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Master chef
+categoria: Variedades
+logo: https://img.faz-o-eli.online/cheftv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2b6f7d46216ab62c3d102614d510975b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_masterchef
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: MTV
+categoria: Variedades
+logo: https://img.faz-o-eli.online/mtv.png
+
+fonte: https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/mtv/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/72b4650c6932cb99572b866f11d5149b/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_mtv
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Multishow
+categoria: Variedades
+logo: https://img.faz-o-eli.online/multishow.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/multishow/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/642d32039541dd3a9c48278e741c9231/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_multishow
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Canção Nova
+categoria: Religiosos
+logo: https://vipcanais.net/images/cancaonova.png
+
+fonte: https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cancaonova/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/131cce5d438d83dc8472e25249593499/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_cancaonova
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Novo Tempo
+categoria: Religiosos
+logo: https://vipcanais.net/images/novotempo.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/novotempo/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Pai Eterno
+categoria: Religiosos
+logo: https://vipcanais.net/images/paieterno.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paieterno/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Rede Gospel
+categoria: Religiosos
+logo: https://vipcanais.net/images/redegospel.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redegospel/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: Rede Vida
+categoria: Religiosos
+logo: https://vipcanais.net/images/redevida.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redevida/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ff82eb9c20b6924dc62e944c02a5366f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_redevida
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TV Aparecida
+categoria: Religiosos
+logo: https://vipcanais.net/images/tvaparecida.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvaparecida/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: TV Evangelizar
+categoria: Religiosos
+logo: https://vipcanais.net/images/tvevangelizar.png
+
+fonte: https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvevangelizar/index.m3u8
+qualidade: HD
+nome: EmbedCanais
+referer: https://playerembedcanais.site/
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - A Bola
+categoria: Portugal
+logo: https://img.faz-o-eli.online/pt_abola.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/123543c38a52e402a3309e5b3a461bf7/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_abola
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Benfica TV
+categoria: Portugal
+logo: https://img.faz-o-eli.online/pt_benficatv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1c7020543cf249e4638868140c661dbb/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_benficatv
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Canal 11
+categoria: Portugal
+logo: https://img.faz-o-eli.online/pt_canal11.prev.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/af4960472e621de9fcc039a9383aba15/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_canal11
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Eleven 1
+categoria: Portugal
+logo: https://img.faz-o-eli.online/eleven.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bd672392d90918295014eba12d8809b8/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_eleven1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Eleven 2
+categoria: Portugal
+logo: https://img.faz-o-eli.online/eleven.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d81bc4538a709055b7d6f32e152932d8/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_eleven2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Eleven 3
+categoria: Portugal
+logo: https://img.faz-o-eli.online/eleven.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0d42bf13f532921e550ff231f33530f0/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_eleven3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 1
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/38a316ab3d5ca0d90e8be208bda19c85/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv1
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 2
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/555d6b8b44e87d3bdb22d125e0ea2d38/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 3
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/b12f6e9677a3308b16b953119a8078d2/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 4
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fadf0066e568b5a9cb2f09e98ded5822/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 5
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8eb907973810bf1ab6fedb15f2b0fa13/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv5
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 6
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e9d2ef376bcc55827dbc457a63ebf12f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv6
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: PT - Sporttv 7
+categoria: Portugal
+logo: https://img.faz-o-eli.online/sportv.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/34903ee068c5dc42b10c313482599d13/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_pt_sportv7
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A Fazenda 18 - 1
+categoria: A Fazenda 18
+logo: https://img.faz-o-eli.online/afazenda.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/968bdf412e28b2cf13d1b1982c9df70f/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_afazenda
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A Fazenda 18 - 2
+categoria: A Fazenda 18
+logo: https://img.faz-o-eli.online/afazenda2.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/99d4c0dd1b956545900d6ef0b7cb60f3/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_afazenda2
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A Fazenda 18 - 3
+categoria: A Fazenda 18
+logo: https://img.faz-o-eli.online/afazenda3.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5b311ccca6e13757acb92a909d058652/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_afazenda3
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A Fazenda 18 - 4
+categoria: A Fazenda 18
+logo: https://img.faz-o-eli.online/afazenda4.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ba0370edc244639e4739fd5454b5a580/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_afazenda4
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
+
+canal: A Fazenda 18 - 5
+categoria: A Fazenda 18
+logo: https://img.faz-o-eli.online/afazenda5.png
+
+fonte: https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fda1343ad8b35c7f3de3d2b96aada436/index.m3u8
+qualidade: HD
+nome: EmbedTV
+referer: https://ww0.embedtv.cc/
+p2p: embedtv_afazenda5
+agente: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36

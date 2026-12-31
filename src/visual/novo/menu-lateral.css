@@ -1,0 +1,282 @@
+/*
+ * Menu lateral do visual novo — baseado na edição TV do IPTVnator
+ * (apps/tv/src/theme.css: aside, .wordmark, nav, .side-caption).
+ * MIT License, Copyright (c) 2019-2026 4gray — ver LICENCA-IPTVNATOR.txt.
+ */
+
+.vn-menu {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  /* 190 px nas TVs antigas (sem clamp); 230 px numa tela de 1920. Igual ao recuo em tema.css. */
+  width: 190px;
+  width: clamp(190px, 12vw, 230px);
+  /* Acima do painel de canais (.live-channels-view, 950), que também é fixo. */
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 14px 18px;
+  padding: clamp(28px, 4.8vh, 52px) clamp(14px, 1.15vw, 22px) clamp(18px, 3vh, 28px);
+  background: #0E0F13;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Sobre o player: escondido até o mouse chegar na borda ou o foco entrar. */
+.vn-menu.flutuante { transform: translateX(-100%); }
+.vn-menu.flutuante.visivel { transform: none; box-shadow: 12px 0 40px rgba(0, 0, 0, 0.6); }
+
+/* ---- Recolhido (abas de filmes e séries): trilho só de ícones ----
+ * Abre por cima, sem empurrar a página, com o mouse ou o foco dentro. */
+.vn-menu.recolhido {
+  width: 76px;
+  padding-left: 10px;
+  padding-right: 10px;
+  overflow: hidden;
+  transition: width 0.2s ease, box-shadow 0.2s ease;
+}
+.vn-menu.recolhido.aberto {
+  width: 230px;
+  padding-left: 14px;
+  padding-right: 14px;
+  box-shadow: 12px 0 40px rgba(0, 0, 0, 0.45);
+}
+.vn-menu.recolhido:not(.aberto) .vn-rotulo,
+.vn-menu.recolhido:not(.aberto) .vn-marca-fidal,
+.vn-menu.recolhido:not(.aberto) .vn-marca small,
+.vn-menu.recolhido:not(.aberto) .vn-marca em,
+.vn-menu.recolhido:not(.aberto) .vn-legenda,
+.vn-menu.recolhido:not(.aberto) .vn-relogio,
+.vn-menu.recolhido:not(.aberto) .vn-radio {
+  display: none;
+}
+.vn-menu.recolhido:not(.aberto) .vn-marca { padding: 0; text-align: center; }
+.vn-menu.recolhido:not(.aberto) nav button {
+  justify-content: center;
+  padding-left: 0;
+  padding-right: 0;
+}
+.vn-menu.recolhido:not(.aberto) .vn-icone { width: auto; }
+.vn-menu.recolhido:not(.aberto) .vn-tema {
+  justify-content: center;
+  margin-left: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.vn-menu.recolhido:not(.aberto) .vn-tema svg { margin-right: 0; }
+.vn-menu.recolhido:not(.aberto) .vn-rodape { padding-left: 0; padding-right: 0; }
+
+/* Recuo da página do tamanho do trilho; o modal do título não fica embaixo dele. */
+.vn.vn-com-menu.vn-menu-recolhido body { padding-left: 76px; }
+.vn.vn-menu-recolhido .vod-modal-backdrop { padding-left: 92px !important; }
+
+.vn-marca {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: 0 14px;
+  margin-bottom: 28px;
+  margin-bottom: clamp(28px, 5.2vh, 56px);
+  background: transparent;
+  border: 0;
+  text-align: left;
+  color: #64D2FF;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 25px;
+  font-size: clamp(25px, 1.6vw, 31px);
+  font-weight: 700;
+  letter-spacing: -1.4px;
+  line-height: 1.1;
+  cursor: pointer;
+}
+.vn-marca span { color: #F5F5F7; }
+.vn-marca small {
+  display: block;
+  margin-top: 8px;
+  color: #9096A5;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+.vn-marca em {
+  margin-left: 8px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #5b1d1d;
+  color: #fecaca;
+  font-size: 11px;
+  font-style: normal;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+
+.vn-menu nav {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  flex-shrink: 1;
+  padding: 7px;
+  margin: -7px;
+  scrollbar-width: none;
+}
+.vn-menu nav::-webkit-scrollbar { display: none; }
+
+.vn-menu nav button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 0;
+  margin-bottom: 4px;
+  margin-bottom: clamp(4px, 0.85vh, 9px);
+  padding: 10px 16px;
+  padding: clamp(10px, 1.3vh, 14px) 16px;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: #9096A5;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-size: clamp(16px, 1.05vw, 19px);
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+.vn-menu nav button:hover { background: rgba(255, 255, 255, 0.08); color: #F5F5F7; }
+.vn-menu nav button[aria-current='page'] {
+  color: #06222F;
+  background: #64D2FF;
+  font-weight: 700;
+}
+.vn-menu nav button:focus,
+.vn-menu nav button:focus-visible,
+.vn-menu nav button.dpad-focused,
+.vn-marca:focus-visible {
+  outline: 2.5px solid #64D2FF;
+  outline-offset: 2px;
+}
+
+.vn-icone {
+  width: 38px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+}
+.vn-icone svg { width: 24px; height: 24px; }
+
+.vn-rodape {
+  margin-top: auto;
+  padding: 20px 14px 0;
+  color: #757B8C;
+  font-size: 12px;
+  line-height: 1.9;
+  letter-spacing: 3px;
+}
+/* Botão de trocar tema claro/escuro (o claro é gerado: scripts/gerar-tema-claro.mjs). */
+.vn-tema {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 0;
+  margin: 0 0 14px -14px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-align: left;
+  cursor: pointer;
+}
+.vn-tema svg { flex: none; margin-right: 10px; }
+.vn-tema:hover { background: rgba(255, 255, 255, 0.12); }
+.vn-tema:focus,
+.vn-tema.dpad-focused { outline: 2.5px solid #64D2FF; outline-offset: 2px; }
+
+.vn-relogio {
+  display: block;
+  color: #F5F5F7;
+  font-size: 24px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+}
+
+.vn-radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+.vn-radio button {
+  min-height: 0;
+  padding: 6px 10px;
+  border: 1px solid #282C38;
+  border-radius: 8px;
+  background: #1A1C22;
+  color: #F5F5F7;
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+.vn-radio .nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+
+/* PIN do modo adulto (o mesmo dos 20 cliques na marca). */
+.vn-pin-fundo {
+  position: fixed;
+  /* top/right/bottom/left e não `inset`: o Chromium 38 das TVs não conhece `inset`. */
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+}
+.vn-pin {
+  width: min(380px, 90vw);
+  padding: 28px;
+  border-radius: 14px;
+  background: #1A1C22;
+  border: 1px solid #282C38;
+  color: #F5F5F7;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+.vn-pin h2 { margin: 0 0 6px; font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; }
+.vn-pin p { margin: 0 0 18px; color: #9096A5; }
+.vn-pin input {
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border: 1px solid #343948;
+  border-radius: 6px;
+  background: #1A1C22;
+  color: #F5F5F7;
+  font-size: 28px;
+  letter-spacing: 12px;
+  text-align: center;
+}
+.vn-pin-botoes { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+.vn-pin-botoes button {
+  min-height: 48px;
+  padding: 0 20px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #1F222A;
+  color: #F5F5F7;
+  font: inherit;
+  cursor: pointer;
+}
+.vn-pin-botoes button.primario { background: #64D2FF; color: #06222F; font-weight: 700; }
+.vn-pin-botoes button:disabled { opacity: 0.35; cursor: default; }

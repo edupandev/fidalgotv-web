@@ -1,0 +1,114 @@
+/* fidalGO (2/3): hero, trilhos horizontais, cartões, pílulas e botões */
+
+/* ---------- Pílulas / chips ---------- */
+.pilulas button, .vod-genero-pill, .download-tab {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: rgba(255, 255, 255, 0.75) !important;
+  border-radius: 999px !important;
+}
+.pilulas button.on, .vod-genero-pill.ativa, .download-tab.active {
+  background: #64D2FF !important;
+  color: #06222F !important;
+  border-color: #64D2FF !important;
+  box-shadow: 0 6px 20px rgba(100, 210, 255, 0.25) !important;
+}
+.pilulas button.on *, .download-tab.active * { color: #06222F !important; }
+
+/* ---------- Hero Apple TV+ ---------- */
+.heroi-vinheta {
+  background:
+    linear-gradient(90deg, rgba(8, 8, 11, 0.94) 0%, rgba(8, 8, 11, 0.55) 45%, transparent 75%),
+    linear-gradient(0deg, #08080B 0%, transparent 50%) !important;
+}
+.heroi-vazio { background: linear-gradient(180deg, #121217, transparent) !important; }
+.heroi-selos span {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 999px !important;
+}
+
+/* ---------- Trilho horizontal rígido (grelha vertical proibida nos conteúdos principais) ---------- */
+.rail-container, .fileira-trilho, .vod-fileira-trilho, .vod-secoes-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  gap: 16px;
+}
+.rail-container::-webkit-scrollbar, .fileira-trilho::-webkit-scrollbar,
+.vod-fileira-trilho::-webkit-scrollbar, .vod-secoes-grid::-webkit-scrollbar { display: none; }
+.fileira-trilho > *, .vod-fileira-trilho > *, .vod-secoes-grid > * { flex: 0 0 auto !important; }
+
+.fileira h2, .vod-fileira-header h2 { font-weight: 700; letter-spacing: -0.02em; }
+.fileira-ver, .vod-fileira-ver { color: rgba(255, 255, 255, 0.7) !important; border-radius: 999px !important; }
+.fileira-ver:hover, .vod-fileira-ver:hover { color: #fff !important; background: rgba(255, 255, 255, 0.08) !important; }
+.fileira-seta, .vod-fileira-seta { border-radius: 16px !important; color: #fff !important; }
+.fileira-seta:hover, .vod-fileira-seta:hover { background: rgba(255, 255, 255, 0.9) !important; color: #000 !important; }
+
+/* ---------- Cartões de capa (filmes/séries) ---------- */
+.cartao-capa-img, .vod-card, .vod-card-img, .vod-card-poster, .movie-poster { border-radius: 16px !important; }
+.cartao-capa-img {
+  background: linear-gradient(135deg, #17171c, #0e0e12) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+.cartao-capa:hover .cartao-capa-img {
+  transform: scale(1.05) translateY(-2px) !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 2px #ffffff, 0 16px 36px rgba(0, 0, 0, 0.85), 0 0 25px rgba(255, 255, 255, 0.3) !important;
+}
+.cartao-capa-prog b, .cartao-largo-prog b { background: linear-gradient(90deg, #FF3B30, #FF6259) !important; }
+
+/* ---------- Cartões de canal ---------- */
+.cartao-largo, .channel-card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 24px !important;
+}
+.cartao-largo:hover, .channel-card:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+  transform: scale(1.02) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6) !important;
+}
+.channel-card { border-radius: 16px !important; }
+.channel-card::before, .channel-card::after { display: none !important; }
+.channel-card.active, .channel-card.selected {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+.cartao-largo-logo { border-radius: 16px !important; background: rgba(255, 255, 255, 0.05) !important; }
+.selo-vivo, .badge-live, .live-badge { background: var(--fg-live, #FF3B30) !important; border-radius: 999px !important; }
+
+/* ---------- Busca ---------- */
+.campo-busca { border-radius: 999px !important; }
+.campo-busca:focus-within { border-color: rgba(255, 255, 255, 0.4) !important; background: rgba(255, 255, 255, 0.1) !important; color: #fff !important; }
+
+/* ---------- Botões primários Apple (branco sólido) ---------- */
+.sem-lista-acao, .download-button, .unlock-btn, .atalhos-caixa button {
+  background: #64D2FF !important;
+  color: #06222F !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  border: 0 !important;
+  box-shadow: 0 8px 24px rgba(100, 210, 255, 0.24) !important;
+}
+.sem-lista-acao *, .download-button * { color: #06222F !important; }
+.cancel-btn { border-radius: 999px !important; }
+
+/* ---------- Página de download ---------- */
+.gradient-orb { opacity: 0.25 !important; filter: blur(80px) grayscale(1) !important; }
+.download-hero h1 span {
+  background: linear-gradient(135deg, #A1A1AA 0%, #E4E4E7 50%, #71717A 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.download-badge { background: rgba(255, 255, 255, 0.14) !important; color: #fff !important; border-radius: 999px !important; }
+
+/* ---------- Acentos ciano/violeta -> titânio ---------- */
+.equalizador i { background: #e4e4e7 !important; }
+.equalizador i:nth-child(2n) { background: #a1a1aa !important; }

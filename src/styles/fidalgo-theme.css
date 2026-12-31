@@ -1,0 +1,112 @@
+/* ==========================================================================
+   fidalGO — Prompt de Engenharia Visual & UI/UX (Apple tvOS / Liquid Glass)
+   Aplica-se EXCLUSIVAMENTE a alterações visuais, CSS, templates HTML e classes
+   de feedback de foco/toque. NÃO altera lógica de negócio, rotas de streaming,
+   chamadas de addons ou métodos do reprodutor.
+   ========================================================================== */
+@import './fidalgo-prompt-base.css';
+@import './fidalgo-prompt-tv.css';
+@import './fidalgo-prompt-rail.css';
+@import './fidalgo-prompt-cards.css';
+
+:root {
+  --fg-bg: #07080D;
+  --fg-surface: rgba(255, 255, 255, 0.07);
+  --fg-border: rgba(255, 255, 255, 0.14);
+  --fg-text: #F5F5F7;
+  --fg-focus: #64D2FF;
+  --fg-focus-rgb: 100, 210, 255;
+  --fg-live: #FF453A;
+  --fg-pine: #30D158;
+  --fg-radius: 18px;
+  --fg-radius-lg: 26px;
+  --fg-glass: blur(18px) saturate(160%);
+  --fg-font: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --focus-ring-color: #64D2FF;
+  --focus-ring-color-rgb: 100, 210, 255;
+  --focus-ring-secondary: #9BE3FF;
+  --focus-ring-secondary-rgb: 155, 227, 255;
+  --player-accent: #64D2FF;
+  --eg-fundo: #0E0F13;
+  --eg-fundo-2: #1A1C22;
+  --eg-violeta: #64D2FF;
+  --eg-violeta-claro: #9BE3FF;
+  --bg-primary: #07080D;
+}
+
+html:not(.vn-claro), html:not(.vn-claro) body {
+  background: var(--fg-bg) !important;
+  color: var(--fg-text);
+  font-family: var(--fg-font) !important;
+  letter-spacing: -0.012em;
+}
+html.vn-claro, html.vn-claro body {
+  font-family: var(--fg-font) !important;
+}
+h1, h2, h3, h4 { font-family: var(--fg-font); letter-spacing: -0.024em; }
+::selection { background: rgba(var(--fg-focus-rgb), 0.35); color: #F5F5F7; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); border-radius: 999px; }
+
+/* ---------- Fundos de página (Tahoe Lake at Night) ---------- */
+html:not(.vn-claro) :is(.page-container, .tela, .app-download-page, .vod-catalog, .vod-pagina, .home-selector) {
+  background:
+    radial-gradient(circle at 75% -8%, rgba(46, 168, 224, 0.16), transparent 40rem),
+    radial-gradient(circle at 12% 0%, rgba(31, 59, 209, 0.24), transparent 36rem),
+    var(--fg-bg) !important;
+}
+
+/* ---------- Superfícies Liquid Glass (Desktop/Web) ---------- */
+.barra-topo, .app-header, .app-header.scrolled, .navegacao-mobile, .vod-sub-barra, .vod-letras-barra,
+.painel-de-canais-container, .sidebar, .glass-popup-menu, .video-glass-controlbar, .settings-dropdown,
+.external-dropdown, .events-modal, .pin-modal, .download-card, .toast, .campo-busca, .fileira-seta,
+.vod-fileira-seta, .painel-menu-contexto, .cartao-no-ar {
+  background: var(--fg-surface) !important;
+  border: 1px solid var(--fg-border) !important;
+  backdrop-filter: var(--fg-glass) !important;
+  -webkit-backdrop-filter: var(--fg-glass) !important;
+}
+.barra-topo {
+  background: rgba(14, 14, 18, 0.62) !important;
+  border-radius: var(--fg-radius-lg) !important;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+.navegacao-mobile { background: rgba(10, 10, 14, 0.88) !important; border-width: 1px 0 0 0 !important; }
+.painel-de-canais-container, .sidebar, .video-glass-controlbar { background: rgba(12, 12, 16, 0.72) !important; }
+
+.vod-modal-backdrop, .events-modal-overlay, .pin-modal-backdrop, .cast-modal-overlay, .atalhos-fundo {
+  background: rgba(4, 4, 6, 0.82) !important;
+}
+.vod-modal, .atalhos-caixa, .events-modal, .pin-modal { border-radius: var(--fg-radius-lg) !important; }
+.atalhos-caixa { background: rgba(14, 14, 18, 0.96) !important; border-color: var(--fg-border) !important; }
+.glass-popup-menu, .settings-dropdown, .external-dropdown, .next-episode-card, .skip-intro-btn, .toast {
+  border-radius: var(--fg-radius) !important;
+}
+
+/* ---------- Logo ---------- */
+.barra-logo { padding: 4px 10px 4px 4px !important; border-radius: 999px !important; }
+.barra-logo:hover { background: rgba(255, 255, 255, 0.08) !important; }
+.barra-logo b { color: #64D2FF !important; }
+.logo-text .fidalgo-fidal, .brand-text .fidalgo-fidal { color: #F5F5F7; font-weight: 600; }
+.logo-text .fidalgo-go, .brand-text .fidalgo-go {
+  background: linear-gradient(135deg, #64D2FF 0%, #9BE3FF 55%, #2EA8E0 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; font-weight: 800;
+}
+
+/* ---------- Segmented control (Tahoe Glass Pills) ---------- */
+.barra-abas { background: rgba(255, 255, 255, 0.06) !important; border-radius: 999px !important; }
+.barra-abas button { color: rgba(245, 245, 247, 0.72) !important; border-radius: 999px !important; font-weight: 500 !important; }
+.barra-abas button:hover { color: #F5F5F7 !important; background: rgba(255, 255, 255, 0.08) !important; }
+.barra-abas button.on { color: #F5F5F7 !important; font-weight: 600 !important; }
+.barra-abas button.destacada, .barra-abas button.destacada svg { color: #64D2FF !important; filter: none !important; }
+.barra-capsula {
+  background: rgba(100, 210, 255, 0.18) !important;
+  border: 1px solid rgba(100, 210, 255, 0.42) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.28) !important;
+}
+.barra-aba-dot { background: #64D2FF !important; box-shadow: 0 0 8px rgba(100, 210, 255, 0.85) !important; }
+.barra-engrenagem.on { color: #64D2FF !important; }
+.barra-radio { background: rgba(255, 255, 255, 0.08) !important; border-color: rgba(255, 255, 255, 0.18) !important; border-radius: 999px !important; }
+.navegacao-mobile-item.ativa, .navegacao-mobile-item.ativa svg { color: #64D2FF !important; }
