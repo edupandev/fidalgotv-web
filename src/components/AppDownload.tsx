@@ -35,7 +35,7 @@ const OPCOES: AppOption[] = [
     urlDownload: APK_RELEASE_URL,
     atalhoCurto: '/tvbox',
     rotuloBotao: 'Baixar Aplicativo da TV (.apk)',
-    tamanhoInfo: 'Versão 1.4.0 · Ultra-leve (ARM) · Android 7.1 ou superior',
+    tamanhoInfo: 'Versão 1.5.0 · 21,8 MB · Ultra-leve (ARM) · Android 7.1 ou superior',
     acessibilidade: [
       'Zero configuração: já abre com os canais prontos, sem digitar login, senha ou lista',
       'Letras grandes (XL), logos grandes e foco branco de alto contraste fácil de enxergar do sofá',
