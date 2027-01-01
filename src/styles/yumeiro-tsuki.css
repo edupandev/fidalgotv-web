@@ -1,0 +1,565 @@
+/* ==========================================================================
+   Yumeiro "Tsuki Night" (月夜) & Liquid Glass Design System for fidalGO Web
+   Baseado na paleta oficial do Yumeiro:
+   - Sumi-Ink Neutrals: #0E0E11 (bg), #16161A (surface), #1E1E23 (high), #09090B (deep)
+   - Moonlight Gold Accent: #F5C46B (accent), #FFDB94 (bright), #D9963F (amber), #1C1407 (onAccent)
+   - Specular Liquid Glass Rim + Slim Expandable Ink Rail (84px -> 248px) + Floating Mobile Dock
+   ========================================================================== */
+
+:root {
+  --yu-bg-top: #18171C;
+  --yu-bg: #0E0E11;
+  --yu-bg-bottom: #09090B;
+  --yu-surface: #16161A;
+  --yu-surface-container: #121215;
+  --yu-surface-high: #1E1E23;
+  --yu-surface-variant: #2A2A30;
+  --yu-outline: #3A3A42;
+  --yu-outline-soft: rgba(255, 255, 255, 0.11);
+  --yu-glass: rgba(255, 255, 255, 0.065);
+  --yu-glass-chrome: rgba(20, 20, 24, 0.82);
+  --yu-rim: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --yu-accent: #F5C46B;
+  --yu-accent-bright: #FFDB94;
+  --yu-accent-amber: #D9963F;
+  --yu-on-accent: #1C1407;
+  --yu-text: #F4F4F6;
+  --yu-text-sec: #C4C4CC;
+  --yu-text-ter: #8F8F99;
+  --yu-live: #D33A41;
+
+  /* Sobrepõe tokens globais do fidalGO para unificar componentes legados e novos */
+  --fg-bg: #0E0E11;
+  --fg-surface: rgba(255, 255, 255, 0.065);
+  --fg-border: rgba(255, 255, 255, 0.11);
+  --fg-text: #F4F4F6;
+  --fg-focus: #F5C46B;
+  --fg-focus-rgb: 245, 196, 107;
+  --fg-live: #D33A41;
+  --focus-ring-color: #F5C46B;
+  --focus-ring-color-rgb: 245, 196, 107;
+  --focus-ring-secondary: #FFDB94;
+  --focus-ring-secondary-rgb: 255, 219, 148;
+  --player-accent: #F5C46B;
+  --fidal-bg: #0E0E11;
+  --fidal-surface: #16161A;
+  --fidal-accent: #F5C46B;
+  --fidal-on-primary: #1C1407;
+  --fidal-ring: rgba(245, 196, 107, 0.45);
+}
+
+.vn {
+  --tv-bg: #0E0E11;
+  --tv-surface: #16161A;
+  --tv-surface-2: #1E1E23;
+  --tv-hover: #24242B;
+  --tv-ativo: rgba(245, 196, 107, 0.16);
+  --tv-text: #F4F4F6;
+  --tv-muted: #9A9AA6;
+  --tv-accent: #F5C46B;
+  --tv-accent-texto: #1C1407;
+  --tv-line: rgba(255, 255, 255, 0.11);
+  --tv-lake: #D9963F;
+  --tv-scroll-thumb: #3A3A42;
+}
+
+/* ── Fundo Tsuki Night (月夜: brilho lunar suave no topo sobre tinta nanquim) ── */
+html:not(.vn-claro),
+html:not(.vn-claro) body {
+  background: var(--yu-bg) !important;
+  color: var(--yu-text) !important;
+}
+
+html:not(.vn-claro) :is(.vn .vn-pagina, .page-container, .tela, .app-download-page, .vod-catalog, .vod-pagina, .home-selector) {
+  background:
+    radial-gradient(58% 42% at 80% -4%, rgba(245, 196, 107, 0.11), transparent 66%),
+    radial-gradient(45% 38% at 14% 6%, rgba(217, 150, 63, 0.06), transparent 62%),
+    linear-gradient(180deg, #16151A 0%, #0E0E11 42%, #09090B 100%) !important;
+}
+
+html:not(.vn-claro) .vn .vn-fundo {
+  background:
+    radial-gradient(60% 70% at 78% 16%, rgba(245, 196, 107, 0.15), transparent 65%),
+    linear-gradient(135deg, rgba(42, 34, 26, 0.42), #0E0E11 80%) !important;
+}
+
+html:not(.vn-claro) .vn .vn-fundo-veu {
+  background:
+    linear-gradient(0deg, #0E0E11 0%, rgba(14, 14, 17, 0.9) 14%, rgba(14, 14, 17, 0) 66%),
+    linear-gradient(90deg, rgba(14, 14, 17, 0.96) 0%, rgba(14, 14, 17, 0.78) 35%, rgba(14, 14, 17, 0.18) 76%) !important;
+}
+
+::selection {
+  background: rgba(245, 196, 107, 0.32) !important;
+  color: #F4F4F6 !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--yu-accent) !important;
+  outline-offset: 2px;
+}
+
+/* ── Barra Superior Flutuante Liquid Glass (Yumeiro Tsuki Top Pill) ── */
+@media (min-width: 769px) {
+  .vn.vn-com-menu body,
+  .vn.vn-com-menu.vn-menu-recolhido body {
+    padding-left: 0 !important;
+  }
+
+  .vn .vn-pagina,
+  .vn .tela-com-barra,
+  .vn .vod-catalog,
+  .app-download-page {
+    padding-top: 80px !important;
+  }
+
+  .vn .vod-sub-barra {
+    top: 74px !important;
+  }
+
+  .vn .vod-letras-barra {
+    top: 136px !important;
+  }
+}
+
+html:not(.vn-claro) .barra-topo {
+  width: min(1320px, calc(100vw - 28px)) !important;
+  height: 54px !important;
+  top: 12px !important;
+  border-radius: 999px !important;
+  background: rgba(20, 20, 24, 0.80) !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  box-shadow: 0 12px 38px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+  backdrop-filter: blur(22px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(160%) !important;
+}
+
+html:not(.vn-claro) .barra-abas {
+  background: rgba(255, 255, 255, 0.045) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-radius: 999px !important;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+html:not(.vn-claro) .barra-abas::-webkit-scrollbar { display: none; }
+
+html:not(.vn-claro) .barra-abas button {
+  color: rgba(244, 244, 246, 0.68) !important;
+  border-radius: 999px !important;
+  padding: 0 11px !important;
+  font-size: 0.82rem !important;
+}
+
+html:not(.vn-claro) .barra-abas button:hover {
+  color: #F4F4F6 !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+
+html:not(.vn-claro) .barra-abas button.on {
+  color: var(--yu-accent-bright) !important;
+  font-weight: 700 !important;
+}
+
+html:not(.vn-claro) .barra-abas button.destacada,
+html:not(.vn-claro) .barra-abas button.destacada svg {
+  color: var(--yu-accent) !important;
+}
+
+html:not(.vn-claro) .barra-capsula {
+  background: rgba(245, 196, 107, 0.18) !important;
+  border: 1px solid rgba(245, 196, 107, 0.44) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
+}
+
+html:not(.vn-claro) .barra-aba-dot {
+  background: var(--yu-accent) !important;
+  box-shadow: 0 0 8px rgba(245, 196, 107, 0.9) !important;
+}
+
+html:not(.vn-claro) .barra-engrenagem.on,
+html:not(.vn-claro) .barra-logo b {
+  color: var(--yu-accent) !important;
+}
+
+.yu-logo-tile-sm {
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 9px !important;
+}
+
+/* Filtros e barra de busca unificada */
+.busca-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.busca-filtro-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  color: var(--yu-text-sec);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.busca-filtro-pill:hover {
+  background: rgba(255, 255, 255, 0.11);
+  color: var(--yu-text);
+}
+
+.busca-filtro-pill.ativo {
+  background: var(--yu-accent);
+  border-color: var(--yu-accent);
+  color: var(--yu-on-accent);
+  font-weight: 800;
+}
+
+.busca-status {
+  margin-top: 12px;
+  font-size: 0.84rem;
+  color: var(--yu-accent-bright);
+  opacity: 0.88;
+}
+
+/* Marca Yumeiro (bloco arredondado 11px com lua dourada + texto fidalGO) */
+.vn-marca {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  padding: 4px 6px !important;
+  margin-bottom: 20px !important;
+}
+
+.yu-logo-tile {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(245, 196, 107, 0.22), rgba(217, 150, 63, 0.08));
+  border: 1px solid rgba(245, 196, 107, 0.38);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 6px 18px rgba(0, 0, 0, 0.35);
+  color: var(--yu-accent);
+}
+
+.yu-marca-texto {
+  display: inline-flex;
+  align-items: baseline;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--yu-text);
+  white-space: nowrap;
+}
+
+.yu-marca-texto b {
+  color: var(--yu-accent);
+  font-weight: 800;
+}
+
+.vn-menu.recolhido:not(.aberto) .yu-marca-texto {
+  display: none !important;
+}
+
+.vn-menu.recolhido:not(.aberto) .vn-marca {
+  justify-content: center !important;
+  padding: 4px 0 !important;
+}
+
+/* Pílulas do trilho lateral (yuRound 16px, iguais ao TvNavRail.kt) */
+.vn-menu nav button {
+  height: 48px !important;
+  border-radius: 16px !important;
+  color: var(--yu-text-sec) !important;
+  border: 1px solid transparent !important;
+  margin-bottom: 4px !important;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease !important;
+}
+
+.vn-menu nav button:hover {
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: var(--yu-text) !important;
+}
+
+.vn-menu nav button[aria-current='page'] {
+  background: rgba(245, 196, 107, 0.16) !important;
+  border-color: rgba(245, 196, 107, 0.32) !important;
+  color: var(--yu-accent-bright) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+  font-weight: 600 !important;
+}
+
+.vn-menu nav button:focus-visible,
+.vn-menu nav button.dpad-focused {
+  background: var(--yu-accent) !important;
+  color: var(--yu-on-accent) !important;
+  outline: none !important;
+  font-weight: 700 !important;
+}
+
+/* ── Hero, Botões, Chips e Destaques (Moonlight Gold) ── */
+.vn .vn-chamada,
+.download-kicker {
+  color: var(--yu-accent) !important;
+}
+
+html:not(.vn-claro) .vn .vn-chamada {
+  display: inline-flex !important;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(245, 196, 107, 0.12);
+  border: 1px solid rgba(245, 196, 107, 0.28);
+  letter-spacing: 0.1em !important;
+  font-weight: 700;
+}
+
+.vn .vn-botao {
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  box-shadow: var(--yu-rim) !important;
+  backdrop-filter: blur(14px);
+}
+
+.vn .vn-botao.principal,
+.vn .vod-btn-play,
+.download-button-ciano,
+.vn-pin-botoes button.primario {
+  background: linear-gradient(180deg, #FFCF7D 0%, #F5C46B 100%) !important;
+  color: var(--yu-on-accent) !important;
+  border: 1px solid rgba(255, 240, 200, 0.45) !important;
+  box-shadow: 0 10px 28px -6px rgba(245, 196, 107, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.55) !important;
+  font-weight: 800 !important;
+}
+
+.vn .vn-botao.principal:hover,
+.vn .vod-btn-play:hover,
+.download-button-ciano:hover {
+  background: linear-gradient(180deg, #FFE0A3 0%, #FFCF7D 100%) !important;
+  transform: translateY(-1px);
+}
+
+/* ── Cartões Liquid Glass (Pôsteres, Canais, Esportes e VOD) ── */
+html:not(.vn-claro) .vn .vn-poster-arte,
+html:not(.vn-claro) .vn .vod-card-poster-thumb {
+  border-radius: 16px !important;
+  background: linear-gradient(155deg, #202027, #121216) !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+  transition: transform 0.2s cubic-bezier(0.2, 0.85, 0.25, 1), border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+html:not(.vn-claro) .vn .vn-poster:hover .vn-poster-arte,
+html:not(.vn-claro) .vn .vod-card-poster:hover .vod-card-poster-thumb {
+  transform: translateY(-4px) scale(1.015);
+  border-color: rgba(245, 196, 107, 0.55) !important;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(245, 196, 107, 0.25) !important;
+}
+
+.vn .vn-poster-arte small {
+  border-radius: 8px !important;
+  background: rgba(14, 14, 17, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  color: var(--yu-accent-bright) !important;
+  font-weight: 700;
+}
+
+html:not(.vn-claro) .vn .vn-canal,
+html:not(.vn-claro) .ev-cartao,
+html:not(.vn-claro) .download-card {
+  background: rgba(255, 255, 255, 0.055) !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+  backdrop-filter: blur(18px) saturate(145%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(145%) !important;
+}
+
+html:not(.vn-claro) .vn .vn-canal:hover,
+html:not(.vn-claro) .ev-cartao:hover {
+  background: rgba(255, 255, 255, 0.085) !important;
+  border-color: rgba(245, 196, 107, 0.48) !important;
+  transform: translateY(-3px);
+}
+
+html:not(.vn-claro) .vn .vn-canal-logo {
+  background: rgba(14, 14, 17, 0.78) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 14px !important;
+}
+
+.vn .vn-canal-logo span {
+  color: var(--yu-accent) !important;
+}
+
+/* Selo AO VIVO no vermelho Yumeiro (#D33A41) e progresso em Moonlight Gold */
+.vn .vn-ao-vivo,
+.ev-selo.vivo {
+  background: var(--yu-live) !important;
+  color: #FFFFFF !important;
+  border-radius: 6px !important;
+}
+
+.vn .vn-progresso b,
+.vn .vod-card-progresso > b,
+.vn .vod-ep-progresso > b {
+  background: var(--yu-accent) !important;
+}
+
+/* Sub-barra VOD, Pílulas e Chips selecionados (estilo Yumeiro chipSelected) */
+html:not(.vn-claro) .vn .vod-sub-barra {
+  background: rgba(22, 22, 26, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+  backdrop-filter: blur(22px) saturate(160%) !important;
+}
+
+.vn .vod-sub-pill,
+.vn .vod-aba,
+.vn .vod-pilula {
+  border-radius: 999px !important;
+}
+
+.vn .vod-sub-pill.ativa,
+.vn .vod-aba.ativa,
+.vn .vod-pilula.ativa {
+  background: var(--yu-accent) !important;
+  border-color: var(--yu-accent) !important;
+  color: var(--yu-on-accent) !important;
+  font-weight: 800 !important;
+}
+
+.vn .vod-letra.ativa {
+  color: var(--yu-accent) !important;
+  border-bottom-color: var(--yu-accent) !important;
+}
+
+.vn .vn-ver-todos:hover,
+.ev-times b {
+  color: var(--yu-accent) !important;
+}
+
+/* Página /instalar harmonizada com Tsuki Night */
+.app-download-page .orb-1 {
+  background: rgba(245, 196, 107, 0.34) !important;
+}
+
+.app-download-page .orb-2 {
+  background: rgba(217, 150, 63, 0.24) !important;
+}
+
+.download-hero h1 span {
+  background: linear-gradient(135deg, #FFDB94, #F5C46B, #D9963F) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+.download-kicker {
+  background: rgba(245, 196, 107, 0.12) !important;
+  border-color: rgba(245, 196, 107, 0.32) !important;
+}
+
+.download-tab.active {
+  background: rgba(245, 196, 107, 0.14) !important;
+  border-color: var(--yu-accent) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+}
+
+.download-badge {
+  background: var(--yu-accent) !important;
+  color: var(--yu-on-accent) !important;
+}
+
+.download-short-box code,
+.download-copy-btn,
+.step-number,
+.requirements li::before {
+  color: var(--yu-accent) !important;
+}
+
+.download-copy-btn,
+.step-number {
+  background: rgba(245, 196, 107, 0.15) !important;
+  border-color: rgba(245, 196, 107, 0.34) !important;
+}
+
+/* ── Mobile Header & Floating Liquid-Glass Dock (assinatura Yumeiro Phone) ── */
+@media (max-width: 768px) {
+  .vn-topo-mobile {
+    margin: 8px 10px 0;
+    height: 52px !important;
+    border-radius: 22px;
+    background: rgba(20, 20, 24, 0.82) !important;
+    border: 1px solid rgba(255, 255, 255, 0.13) !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(20px) saturate(160%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+  }
+
+  .vn-topo-mobile-marca b {
+    color: var(--yu-accent) !important;
+  }
+
+  .vn-topo-mobile-marca small {
+    background: rgba(245, 196, 107, 0.16) !important;
+    color: var(--yu-accent-bright) !important;
+  }
+
+  .vn.vn-com-menu body,
+  .vn.vn-com-menu.vn-menu-recolhido body {
+    padding-top: 66px !important;
+    padding-bottom: calc(84px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* Dock inferior flutuante em cápsula de vidro líquido (igual ao Yumeiro) */
+  .navegacao-mobile {
+    left: 10px !important;
+    right: 10px !important;
+    bottom: calc(8px + env(safe-area-inset-bottom)) !important;
+    padding: 5px 6px !important;
+    border-radius: 26px !important;
+    background: rgba(20, 20, 24, 0.84) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+    backdrop-filter: blur(22px) saturate(165%) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(165%) !important;
+  }
+
+  .navegacao-mobile-item {
+    border-radius: 20px !important;
+    min-height: 48px !important;
+    color: rgba(244, 244, 246, 0.58) !important;
+  }
+
+  .navegacao-mobile-item.ativa {
+    background: rgba(245, 196, 107, 0.16) !important;
+    color: var(--yu-accent-bright) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  .navegacao-mobile-item.ativa svg {
+    color: var(--yu-accent) !important;
+  }
+
+  html:not(.vn-claro) .vn-menu.aberto-mobile {
+    background: rgba(18, 18, 22, 0.96) !important;
+    border-top-right-radius: 26px !important;
+    border-bottom-right-radius: 26px !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .vn-menu.aberto-mobile .yu-marca-texto {
+    display: inline-flex !important;
+  }
+}

@@ -68,13 +68,6 @@ const ITENS: Item[] = [
 /** Na TV, as mesmas seções da barra antiga da TV, mais Ajustes. */
 const ITENS_TV = ITENS.filter((i) => ['/', '/tv', '/filmes', '/series', '/favoritos', '/busca', '/ajustes'].indexOf(i.rota) >= 0);
 
-/**
- * Abas de filmes e séries (o título aberto também vive nelas: "Explorar
- * título" navega para /movies). Nelas o menu fica recolhido só nos ícones,
- * para sobrar espaço para os pôsteres e a ficha do título.
- */
-const ROTAS_VOD = ['/filmes', '/movies', '/series', '/animacoes', '/animes', '/doramas'];
-
 const ativo = (i: Item, caminho: string) =>
   caminho === i.rota || (i.prefixos ? i.prefixos.some((p) => caminho.indexOf(p) === 0) : false);
 
@@ -116,10 +109,9 @@ export const MenuLateral = memo(function MenuLateral({ visible, autoHide }: Prop
   const [mouseDentro, setMouseDentro] = useState(false);
   const [gavetaMobile, setGavetaMobile] = useState(false);
   const mostrar = visible !== false && (!flutuante || mouseNaBorda || focoDentro || pedePin);
-  // Recolhido nas abas de filmes e séries; abre por cima (sem empurrar a
-  // tela) com o mouse em cima ou o foco do controle remoto dentro.
-  const recolhido = !flutuante && ROTAS_VOD.indexOf(pathname) >= 0;
-  const aberto = !recolhido || mouseDentro || focoDentro || pedePin;
+  // Estilo Yumeiro TvNavRail: trilho fino (84px) por padrão em todas as telas, expandindo (248px) por cima ao passar o mouse ou focar.
+  const recolhido = !flutuante;
+  const aberto = mouseDentro || focoDentro || pedePin;
 
   useEffect(() => {
     const id = window.setInterval(() => setHora(relogio()), 15_000);
@@ -224,9 +216,16 @@ export const MenuLateral = memo(function MenuLateral({ visible, autoHide }: Prop
         onMouseLeave={() => setMouseDentro(false)}
       >
         <button type="button" className="vn-marca" onClick={aoClicarMarca} aria-label="fidalGO — início">
-          <span className="vn-marca-fidal">fidal</span><span>GO</span>
-          {isAdultUnlocked && <em>+18</em>}
-          <small>TV</small>
+          <span className="yu-logo-tile" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+              <path d="M21.5 6.5A9.5 9.5 0 1 0 25.5 21 7.8 7.8 0 0 1 21.5 6.5Z" fill="currentColor" />
+              <circle cx="23.5" cy="9.5" r="1.8" fill="#FFF3D1" />
+            </svg>
+          </span>
+          <span className="yu-marca-texto">
+            <span className="vn-marca-fidal">fidal</span><b>GO</b>
+            {isAdultUnlocked && <em>+18</em>}
+          </span>
         </button>
 
         <nav aria-label="Seções">

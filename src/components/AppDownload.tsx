@@ -1,7 +1,5 @@
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { MenuLateral } from '../visual/novo/MenuLateral';
-import { visualNovoLigado } from '../visual/preferencia';
 import { BarraTopo } from './BarraTopo';
 import './AppDownload.css';
 
@@ -133,7 +131,6 @@ function detectarAbaPadrao(): AppId {
 
 export function AppDownload() {
   const navigate = useNavigate();
-  const vn = visualNovoLigado();
   const padrao = useMemo(() => detectarAbaPadrao(), []);
   const [aba, setAba] = useState<AppId>(padrao);
   const [copiado, setCopiado] = useState<string | null>(null);
@@ -159,7 +156,7 @@ export function AppDownload() {
 
   return (
     <div className="app-download-page">
-      {vn ? <MenuLateral /> : <BarraTopo />}
+      <BarraTopo />
       <div className="download-bg" aria-hidden="true">
         <div className="gradient-orb orb-1" />
         <div className="gradient-orb orb-2" />

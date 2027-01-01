@@ -12,8 +12,6 @@ import { useAdultMode } from '../contexts/adultoContexto';
 import { assinar, atual as atualRadio, parar as pararRadio } from '../services/radioPlayer';
 import { MarcaFidalGo } from './MarcaFidalGo';
 import { ehTv } from '../plataforma/tv';
-import { useVisualNovo } from '../visual/preferencia';
-import { MenuLateral } from '../visual/novo/MenuLateral';
 import './AppHeader.css';
 import './BarraTopo.css';
 
@@ -42,8 +40,9 @@ const ABAS: Aba[] = [
   { rota: '/radios', rotulo: 'Rádios', icone: <svg viewBox="0 0 24 24" {...tr}><rect x="3" y="8" width="18" height="12" rx="2" /><circle cx="15" cy="14" r="3" /><path d="M7 12h3M7 16h3M5 8l11-5" /></svg> },
   { rota: '/addons', rotulo: 'Nuvio Addons', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" /><circle cx="12" cy="12" r="3" /></svg> },
   {
-    rota: '/app',
-    rotulo: 'Baixar app',
+    rota: '/instalar',
+    rotulo: 'Na TV',
+    prefixos: ['/app'],
     destacada: true,
     icone: (
       <svg viewBox="0 0 24 24" {...tr}>
@@ -77,13 +76,11 @@ interface BarraTopoProps {
 }
 
 /**
- * A barra do topo de hoje ou, com Ajustes > Visual > Novo ligado, o menu
- * lateral do visual novo (src/visual/novo). Todas as telas usam este
- * componente, então trocar aqui troca em todas.
+ * Barra superior flutuante Liquid Glass (estilo Yumeiro Tsuki) em todas as telas.
+ * No celular (<= 768px) exibe o cabeçalho flutuante compacto com marca, busca e ajustes.
  */
 export const BarraTopo = memo(function BarraTopo(props: BarraTopoProps = {}) {
-  const novo = useVisualNovo();
-  return novo ? <MenuLateral {...props} /> : <BarraTopoAtual {...props} />;
+  return <BarraTopoAtual {...props} />;
 });
 
 const BarraTopoAtual = memo(function BarraTopoAtual({ visible: visibleProp, autoHide }: BarraTopoProps = {}) {
@@ -228,6 +225,30 @@ const BarraTopoAtual = memo(function BarraTopoAtual({ visible: visibleProp, auto
 
   return (
     <>
+      {visibleProp !== false && !deveAutoEsconder && (
+        <header className="vn-topo-mobile" aria-label="Topo fidalGO TV">
+          <button type="button" className="vn-topo-mobile-marca" onClick={aoClicarLogo}>
+            <span className="yu-logo-tile yu-logo-tile-sm" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="16" height="16" fill="none">
+                <path d="M21.5 6.5A9.5 9.5 0 1 0 25.5 21 7.8 7.8 0 0 1 21.5 6.5Z" fill="currentColor" />
+                <circle cx="23.5" cy="9.5" r="1.8" fill="#FFF3D1" />
+              </svg>
+            </span>
+            <span>fidal</span><b>GO</b> <small>TV</small>
+          </button>
+          <div className="vn-topo-mobile-acoes">
+            <button type="button" aria-label="Buscar" onClick={() => navigate('/busca')}>
+              <svg viewBox="0 0 24 24" {...tr}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            </button>
+            <button type="button" aria-label="Addons" onClick={() => navigate('/addons')}>
+              <svg viewBox="0 0 24 24" {...tr}><path d="M12 2v4M12 18v4M2 12h4M18 12h4" /><circle cx="12" cy="12" r="3" /></svg>
+            </button>
+            <button type="button" aria-label="Ajustes" onClick={() => navigate('/ajustes')}>
+              <svg viewBox="0 0 24 24" {...tr}><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z" /></svg>
+            </button>
+          </div>
+        </header>
+      )}
       <header
         className={`barra-topo ${!isVisivel ? 'oculta' : ''}`}
         onFocus={() => setFocoDentro(true)}
@@ -251,7 +272,13 @@ const BarraTopoAtual = memo(function BarraTopoAtual({ visible: visibleProp, auto
         }}
       >
         <button className="barra-logo" onClick={aoClicarLogo} aria-label="fidalGO — início">
-          <MarcaFidalGo tamanho={30} />
+          <span className="yu-logo-tile yu-logo-tile-sm" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="16" height="16" fill="none">
+              <path d="M21.5 6.5A9.5 9.5 0 1 0 25.5 21 7.8 7.8 0 0 1 21.5 6.5Z" fill="currentColor" />
+              <circle cx="23.5" cy="9.5" r="1.8" fill="#FFF3D1" />
+            </svg>
+          </span>
+          <MarcaFidalGo tamanho={26} />
           {isAdultUnlocked && <em className="adult-badge">+18</em>}
         </button>
 

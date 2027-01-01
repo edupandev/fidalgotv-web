@@ -8,6 +8,7 @@ import './visual/preferencia'
 // Tema visual fidalGO (Apple tvOS / Liquid Glass): carregado por último para sobrepor o visual.
 import './styles/fidalgo-theme.css'
 import './styles/fidalgo-responsive.css'
+import './styles/yumeiro-tsuki.css'
 
 // Android TV / TV Box (APK fidalGO, Fire TV, Mi Box): modo otimizado sem blur pesado na GPU.
 if (/Android TV|SmartTV|BRAVIA|MiBox|MiStick|FireTV|AFT|CrKey|FidalGoTV|FIDALGO/i.test(navigator.userAgent)) {
