@@ -230,6 +230,7 @@ export async function buildUnifiedChannels(): Promise<{ blocks: ChannelBlock[]; 
     return { blocks: memCache.blocks, txt: memCache.txt };
   }
 
+  const liveM3uTxt = readPublicFile('listas/canais/fidalgo_tv.m3u');
   const baseTxt = readPublicFile('listas/canais/fidalgo_base.txt');
   const iprtlTxt = readPublicFile('listas/canais/iprtl_extra.txt');
   const iptvcomLocalTxt = readPublicFile('listas/canais/iptvcom_extra.txt');
@@ -242,7 +243,10 @@ export async function buildUnifiedChannels(): Promise<{ blocks: ChannelBlock[]; 
     fetchTextWithTimeout(YUMEIRO_BDXTV_URL, 4500),
   ]);
 
-  const primaryBlocks = parseFidalgoTxt(baseTxt);
+  const primaryBlocks = [
+    ...(liveM3uTxt ? parseIptvComM3u(liveM3uTxt, false, 'fidalGO Live') : []),
+    ...parseFidalgoTxt(baseTxt),
+  ];
   const extraBlocks = [
     ...parseFidalgoTxt(iprtlTxt),
     ...(liveBrazilM3u ? parseIptvComM3u(liveBrazilM3u, false, 'iptv-com BR') : []),
