@@ -606,3 +606,39 @@ html:not(.vn-claro) .vn .vod-sub-barra {
     display: inline-flex !important;
   }
 }
+
+/* ── Alto contraste para Heroi e Cartões de Eventos/Esportes no tema escuro ── */
+html:not(.vn-claro) .heroi h1 {
+  color: #FFFFFF !important;
+}
+
+html:not(.vn-claro) .heroi-selos span {
+  color: #F4F4F6 !important;
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+}
+
+html:not(.vn-claro) .heroi-sinopse {
+  color: #D0D0DA !important;
+}
+
+html:not(.vn-claro) .ev-cartao {
+  color: #F4F4F6 !important;
+}
+
+html:not(.vn-claro) .ev-liga,
+html:not(.vn-claro) .ev-times span,
+html:not(.vn-claro) .ev-cartao footer,
+html:not(.vn-claro) .ev-cartao footer span {
+  color: #F4F4F6 !important;
+}
+
+html:not(.vn-claro) .ev-selo:not(.vivo) {
+  color: #F5C46B !important;
+  background: rgba(245, 196, 107, 0.14) !important;
+  border: 1px solid rgba(245, 196, 107, 0.30) !important;
+}
+
+html:not(.vn-claro) .ev-times b {
+  color: #F5C46B !important;
+}
