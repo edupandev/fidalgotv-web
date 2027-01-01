@@ -1,884 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tvaparecida.png" group-title="Canais Abertos",Aparecida
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1a7c8f062020af2946765262673ffbb4/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/band.png" group-title="Canais Abertos",Band SP
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsp/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="Canais Abertos",Cultura
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4466025a1e5e259b02481534e7666214/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo AM
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c46fc5a1cd876fee625619f6ab22ebf5/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo CE
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c3ccd9af9ff35769e44b9ce11ff012e3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo DF
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globodf/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo ES
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/200271339634cee9a574d978bab8a630/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globo.webp" group-title="Canais Abertos",Globo Espírito Santo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globoes/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo GO
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/67827c9ea23da753507eb44971122285/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo MG
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c75a2acc68d75a4b30dcdb7b3f04e91a/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globo.webp" group-title="Canais Abertos",Globo Minas
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globomg/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globonovelas.png" group-title="Canais Abertos",Globo Novelas
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2eb88d477c197cc819508efdf047362e/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo PB
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5b3881daed49feffe5cf5ba8732460f9/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo PE
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/134b46f7502cdb13376285a4ca151cbe/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globo.webp" group-title="Canais Abertos",Globo Porto Alegre
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globors/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globo.webp" group-title="Canais Abertos",Globo Rio
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globorj/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="Canais Abertos",Globo RJ
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e2a4aa6f2cf4946cd2eb1a5024a05a07/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo RS
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ef89c6d958fa7ee4ffdc05df631e9cfa/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globo.webp" group-title="Canais Abertos",Globo São Paulo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globosp/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="Canais Abertos",Globo SP
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e3168a633a673ef4e0a8c948afcee81c/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="Canais Abertos",Record DF
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recorddf/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="Canais Abertos",Record Espírito Santo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordes/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="Canais Abertos",Record Minas
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordmg/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="Canais Abertos",Record Rio
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordrj/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="Canais Abertos",Record São Paulo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordsp/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/redetv.png" group-title="Canais Abertos",RedeTV!
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redetv/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/sbtsp.png" group-title="Canais Abertos",SBT Rio
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sbtrj/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/sbtsp.png" group-title="Canais Abertos",SBT São Paulo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sbtsp/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/tvcultura.png" group-title="Canais Abertos",TV Cultura
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvcultura/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tvpaieterno.png" group-title="Canais Abertos",TV Pai Eterno
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bacd3b8cf4a9babaeedaa0de9987c928/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 02
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo02/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 03
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo03/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 04
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo04/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/amazonprimevideo.png" group-title="Esportes",Amazon Prime 05
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amazonprimevideo05/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/appletv1.png" group-title="Esportes",Apple TV 01
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv01/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/appletv1.png" group-title="Esportes",Apple TV 02
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv02/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 03
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv03/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 04
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv04/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 05
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv05/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/appletv1.png" group-title="Esportes",Apple TV 06
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/appletv06/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/bandsports/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/canalgoat.png" group-title="Esportes",Canal GOAT
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/canalgoat/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/canaloff.png" group-title="Esportes",Canal Off
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/canaloff/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/cazetv.png" group-title="Esportes",CazéTV
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cazetv.png" group-title="Esportes",CazeTV 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/812be58e4a9939a953673eeb0003aeaa/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv2/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 3
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv3/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 4
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv4/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 5
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv5/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cazetv.png" group-title="Esportes",CazéTV 6
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cazetv6/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="Esportes",Combate
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/combate/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/dazn.png" group-title="Esportes",DAZN
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/dazn/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 07
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus07/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 08
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus08/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/disneyplus.png" group-title="Esportes",Disney + 09
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus09/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/disneyplus.png" group-title="Esportes",Disney Plus 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/4620d9a3e98c1a1a6c47562f29ad9f7f/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/disneyplus.png" group-title="Esportes",Disney Plus 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0d2968e52302f81dd7e7ce88b9f3e7c2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/disneyplus.png" group-title="Esportes",Disney Plus 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ec08232fdda36206d1cf2c20361bfbfa/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+ 02
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus02/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+ 03
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus03/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+ 04
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus04/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+ 05
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus05/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/disneyplus.png" group-title="Esportes",Disney+ 06
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/disneyplus06/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn.png" group-title="Esportes",ESPN
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn2.png" group-title="Esportes",ESPN 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn3.png" group-title="Esportes",ESPN 3
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn4.png" group-title="Esportes",ESPN 4
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn4/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn5.png" group-title="Esportes",ESPN 5
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn5/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/espn6.png" group-title="Esportes",ESPN 6
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/espn6/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/getv.png" group-title="Esportes",GE TV
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/getv/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/max.png" group-title="Esportes",Max - 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ab6f764a9b348a2334c76673e4d48c7c/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/max.png" group-title="Esportes",Max - 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/898a54c724c9f77cc2b77cd0e8037de2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/max.png" group-title="Esportes",Max - 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8b1e8cdd55a88832fd17c4d7dcb33154/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max 02
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max02/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max 03
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max03/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max 04
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max04/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max 05
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max05/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/max.png" group-title="Esportes",Max 06
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/max06/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/nsports.png" group-title="Esportes",N Sports
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/nsports/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/nossofutebol.png" group-title="Esportes",Nosso Futebol
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/nossofutebol/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/paramountplus.png" group-title="Esportes",Paramount +
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/paramountplus.png" group-title="Esportes",Paramount + 02
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus02/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/paramountplus.png" group-title="Esportes",Paramount Plus
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/3419e4d93ebbe312c67316afb6c7e656/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/paramountplus.png" group-title="Esportes",Paramount Plus 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2d7ec8e2eccabd67f087f91d14e6920a/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 03
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus03/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 04
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus04/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 05
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus05/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 06
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus06/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Esportes",Paramount+ 07
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paramountplus07/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/81bb03ba0f70220ab328770bba265f7e/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 4
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere4/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere5/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 6
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere6/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 7
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere7/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 8
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiere8/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/premiere.png" group-title="Esportes",Premiere Clubes
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/premiereclubes/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/primevideo.png" group-title="Esportes",Prime Video
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/40f1f2bfd95a7df2d443a6605ae25eae/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/primevideo.png" group-title="Esportes",Prime Video 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/611254f479b36d399fa0da7f0b4c87e2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/primevideo.png" group-title="Esportes",Prime Video 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e7e27886b220f03d8ca47ae1f8b9ef34/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/primevideo.png" group-title="Esportes",Prime Video 4
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/85ea02d3d760052a459e9ffe40c891cc/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportv3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv4.png" group-title="Esportes",Sportv 4
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/692d92dd3191d26b2081f48b50b37482/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +1
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet1/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet2/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/sportynet.png" group-title="Esportes",SportyNet +3
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sportynet3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Esportes",TNT
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tnt/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/ufcfightpass.png" group-title="Esportes",UFC Fight Pass
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/536f15753a6b881b4033044136e922e9/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/xsports.png" group-title="Esportes",Xsports
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/xsports/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/aee.png" group-title="Filmes e Séries",A&E
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/aee/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/amc.png" group-title="Filmes e Séries",AMC
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amc/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/amcseries.png" group-title="Filmes e Séries",AMC Séries
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/amcseries/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/axn/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cinemax/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/globoplaynovelas.png" group-title="Filmes e Séries",Globoplay Novelas
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/globoplaynovelas/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbo/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbo2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbofamily/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbomundi/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hboplus/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbopop/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/hbosignature.png" group-title="Filmes e Séries",HBO Signature
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hbosignature/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hboxtreme.png" group-title="Filmes e Séries",HBO Xtreme
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/hboxtreme/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Filmes e Séries",HGTV
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8b66cc4a044396f1dbe38906f480217d/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/megapix/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/off.png" group-title="Filmes e Séries",OFF
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/688262ceb45a0e49bcd2d6e0646d4ab6/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sonychannel.png" group-title="Filmes e Séries",Sony Channel
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/sonychannel/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/space.png" group-title="Filmes e Séries",Space
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/space/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/starchannel.png" group-title="Filmes e Séries",Star Channel
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/880310134814dd95c5486214843f262d/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/studiouniversal.png" group-title="Filmes e Séries",Studio Universal
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/studiouniversal/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tcm.png" group-title="Filmes e Séries",TCM
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/90f27588b1e327cf141d3507c3c7ca98/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcaction/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecinecult.png" group-title="Filmes e Séries",Telecine Cult
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tccult/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecinefun.png" group-title="Filmes e Séries",Telecine Fun
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcfun/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecinepipoca.png" group-title="Filmes e Séries",Telecine Pipoca
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcpipoca/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecinepremium.png" group-title="Filmes e Séries",Telecine Premium
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tcpremium/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/telecinetouch.png" group-title="Filmes e Séries",Telecine Touch
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tctouch/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tlc.png" group-title="Filmes e Séries",TLC
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/6f30bf4a9f11e57665070348f74ef468/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tntnovelas.png" group-title="Filmes e Séries",TNT Novelas
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tntnovelas/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Series
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tntseries/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/universaltv.png" group-title="Filmes e Séries",Universal
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/29fbc6341bebc797e94d06f000853ae8/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/universaltv.png" group-title="Filmes e Séries",Universal TV
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/universaltv/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/usa.png" group-title="Filmes e Séries",USA
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/usa/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/warnertv.png" group-title="Filmes e Séries",Warner Channel
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/warner/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Infantil",24H Chaves
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7d2636aacb1ee7992a85905558750c6f/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Infantil",24H Dragon Ball Z
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/169dbfd5ca017552a64eeaea4fd3e3ea/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Infantil",24H Naruto Clássico
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2bcb224bbedf88561540ca27cce87b37/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Infantil",24H Os Simpsons
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5a559efcc8c195e9e6c2e00fe605e5e1/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Infantil",24H Pica Pau
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/f81df0f292561afef01f55f24ff0b2c7/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cartoonnetwork.png" group-title="Infantil",Cartoon Network
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cartoonnetwork/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cartoonito.png" group-title="Infantil",Cartoonito
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cartoonito/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoverykids.png" group-title="Infantil",Discovery Kids
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverykids/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/gloob.png" group-title="Infantil",Gloob
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gloob/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/gloobinho.png" group-title="Infantil",Gloobinho
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gloobinho/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/tooncast.png" group-title="Infantil",Tooncast
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tooncast/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/tvratimbum.png" group-title="Infantil",TV Ra Tim Bum
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvratimbum/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoveryhh.png" group-title="Documentários",Discovery H&H
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/7d613bfc58d9d7c57241c10966e6fdd4/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoverychannel.png" group-title="Documentários",Discovery ID
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/242ff3a1f59c0486d0d32017958bb6cf/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/bandnews.png" group-title="Notícias",Band News
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1120dd24751188ba379fcf124e980d18/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/band.png" group-title="Notícias",Band RJ
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bf22e27fc9427dce02c5a6996215db69/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png" group-title="Notícias",CNN Brasil
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cnnbrasil/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/globonews.png" group-title="Notícias",Globo News
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d356c7990ac7303b8064a029f6ed5cde/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/jovempannews.png" group-title="Notícias",Jovem Pan News
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/jovempannews/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Notícias",Record GO
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/174e36debb6137f3c2785799b2e71632/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Notícias",Record MG
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/660f09650587d207c086b58cb7be5169/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/recordnews.png" group-title="Notícias",Record News
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/recordnews/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Notícias",Record RJ
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/94d7e43f7cf3d81156628bdd313dc6a8/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/record.png" group-title="Notícias",Record SP
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/86a9df8bc1727b618ea30b48dc119ddb/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Notícias",SBT RJ
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/46198cadfe35fc0b5160bbdbd82c23d0/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="Notícias",SBT SP
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/84508553febf254a0def3232ed333434/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Variedades",24H Friends
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/9c29104993542931268978275c34a988/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/24h.png" group-title="Variedades",24H Todo Mundo Odeia o Cris
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/c667cdee31776c5e240e4bd823922836/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/adultswim.png" group-title="Variedades",Adult Swim
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/adultswim/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/animalplanet.png" group-title="Variedades",Animal Planet
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/animalplanet/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoverychannel.png" group-title="Variedades",Discovery Channel
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverychannel/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/discoveryhh.png" group-title="Variedades",Discovery Home & Health
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryhh/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Variedades",Discovery Science
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryscience/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Variedades",Discovery Theater
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoverytheater/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Variedades",Discovery Turbo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryturbo/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Variedades",Discovery World
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryworld/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/foodnetwork.png" group-title="Variedades",Food Network
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/foodnetwork/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/gnt.png" group-title="Variedades",GNT
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/gnt/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Variedades",History
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/history/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Variedades",History 2
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/history2/index.m3u8
-#EXTINF:-1 tvg-logo="https://1.embedcanaisdetv.com/images/discoveryid.png" group-title="Variedades",Investigation Discovery
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/discoveryid/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/cheftv.png" group-title="Variedades",Master chef
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/2b6f7d46216ab62c3d102614d510975b/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/mtv.png" group-title="Variedades",MTV
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/mtv/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Variedades",Multishow
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/multishow/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/cancaonova.png" group-title="Religiosos",Canção Nova
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/cancaonova/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/novotempo.png" group-title="Religiosos",Novo Tempo
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/novotempo/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/paieterno.png" group-title="Religiosos",Pai Eterno
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/paieterno/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/redegospel.png" group-title="Religiosos",Rede Gospel
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redegospel/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/redevida.png" group-title="Religiosos",Rede Vida
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/redevida/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/tvaparecida.png" group-title="Religiosos",TV Aparecida
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvaparecida/index.m3u8
-#EXTINF:-1 tvg-logo="https://vipcanais.net/images/tvevangelizar.png" group-title="Religiosos",TV Evangelizar
-#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz/tvevangelizar/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/pt_abola.png" group-title="Portugal",PT - A Bola
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/123543c38a52e402a3309e5b3a461bf7/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/pt_benficatv.png" group-title="Portugal",PT - Benfica TV
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/1c7020543cf249e4638868140c661dbb/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/pt_canal11.prev.png" group-title="Portugal",PT - Canal 11
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/af4960472e621de9fcc039a9383aba15/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/eleven.png" group-title="Portugal",PT - Eleven 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/bd672392d90918295014eba12d8809b8/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/eleven.png" group-title="Portugal",PT - Eleven 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/d81bc4538a709055b7d6f32e152932d8/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/eleven.png" group-title="Portugal",PT - Eleven 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/0d42bf13f532921e550ff231f33530f0/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/38a316ab3d5ca0d90e8be208bda19c85/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/555d6b8b44e87d3bdb22d125e0ea2d38/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/b12f6e9677a3308b16b953119a8078d2/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 4
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fadf0066e568b5a9cb2f09e98ded5822/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 5
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/8eb907973810bf1ab6fedb15f2b0fa13/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 6
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/e9d2ef376bcc55827dbc457a63ebf12f/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Portugal",PT - Sporttv 7
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/34903ee068c5dc42b10c313482599d13/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/afazenda.png" group-title="A Fazenda 18",A Fazenda 18 - 1
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/968bdf412e28b2cf13d1b1982c9df70f/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="A Fazenda 18",A Fazenda 18 - 2
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/99d4c0dd1b956545900d6ef0b7cb60f3/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/afazenda3.png" group-title="A Fazenda 18",A Fazenda 18 - 3
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/5b311ccca6e13757acb92a909d058652/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/afazenda4.png" group-title="A Fazenda 18",A Fazenda 18 - 4
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/ba0370edc244639e4739fd5454b5a580/index.m3u8
-#EXTINF:-1 tvg-logo="https://img.faz-o-eli.online/afazenda5.png" group-title="A Fazenda 18",A Fazenda 18 - 5
-#EXTVLCOPT:http-referrer=https://ww0.embedtv.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36
-https://d1fef5dd7e4357116a4a09ec1bbffcaa.s25-cloudfront-net.lat/stream/fda1343ad8b35c7f3de3d2b96aada436/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Documentários",Detetives Médicos
 https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" group-title="Documentários",KFood
@@ -919,12 +39,38 @@ https://cc-vvkv6xjfc6w5v.akamaized.net/ogc/desi/desi.m3u8
 https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://github.com/iprtl/p1/raw/master/logo/fuel.webp" group-title="Esportes",Fuel tv
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbr-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/qHZ23Ue.png" group-title="Esportes",GE TV
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/TVGlobo2025.png" group-title="Esportes",Globo SP
+http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60e5ea9a9bb4200008376f76/colorLogoPNG.png" group-title="Esportes",Motorvision
 https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Premiere.webp" group-title="Esportes",Premiere 2
+#EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Premiere.webp" group-title="Esportes",Premiere 3
+#EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Premiere.webp" group-title="Esportes",Premiere 4
+#EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Premiere.webp" group-title="Esportes",Premiere 5
+#EXTVLCOPT:http-user-agent=Mozilla/50 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Premiere.webp" group-title="Esportes",Premiere Clubes
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/RACER_Select_Logo_1920x1080_Apr_2025.png" group-title="Esportes",Racer Brasil
 https://jmp2.uk/plu-65a6818c7bdc8d0008457b21.m3u8
+#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/record.png" group-title="Esportes",Record SP
+https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/colorLogoPNG.png" group-title="Esportes",SFT Combat
 https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/sportv.png" group-title="Esportes",Sportv
+https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Sportv2.png" group-title="Esportes",Sportv 2
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/Sportv3.png" group-title="Esportes",Sportv 3
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="Esportes",TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64c815e8a1c6130008fef928/colorLogoPNG.png" group-title="Esportes",Ubisoft tv
@@ -1035,10 +181,14 @@ https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="Notícias",Canal UOL
 https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cnnbr.png" group-title="Notícias",CNN Brasil
+https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8?wowzasessionid=@iprtlk
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6317ba014d4d040007227f72/colorLogoPNG.png" group-title="Notícias",JP News
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Jovem_Pan/Jovem_Pan_News_BR/Jovem_Pan_News.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/645a99282858cb0008ea8378/colorLogoPNG.png" group-title="Notícias",New Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8?wowzasessionid=@iprtlk
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/RecordNew.webp" group-title="Notícias",Record News
+https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn.m3u8?wowzasessionid=@iprtlk
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LnApLKd.png" group-title="Notícias",SBT News
 https://amg00527-amg00527c5-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00527-amg00527c5-amgplt0026/playlist.m3u8?wowzasessionid=@iprtlk
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/times-brasil-cnbc-br.png" group-title="Notícias",Times Brasil
@@ -1133,3 +283,194 @@ https://d1qvkge2x4ev90.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://api-ott.tv5monde.com/loggingmediaurlpassthrough/a.m3u8?avod=1&app_name=%7B%7BappName%7D%7D&app_bundle=%7B%7BappPackage%7D%7D&device_width=%7B%7BplayerWidth%7D%7D&device_height=%7B%7BplayerHeight%7D%7D&tld=%7B%7BAppDomain%7D%7D&content_cat=%7B%7BAppCat%7D%7D&app_version=%7B%7BAppVersion%7D%7D&app_store_url=%7B%7BAppStoreUrl%7D%7D&did=%7B%7BDID%7D%7D&dnt=%7B%7BDNT%7D%7D&coppa=%7B%7BCoppa%7D%7D&us_privacy=%7B%7BUsPrivacy%7D%7D&gdpr=%7B%7BGdpr%7D%7D&gdpr_consent=%7B%7BGdprConsent%7D%7D&cb=API_randomCB&device_type=tv&device_make=%7B%7BDeviceMake%7D%7D&device_model=%7B%7BDeviceModel%7D%7D&device_os=%7B%7BoperatingSystem%7D%7D&language=%7B%7Blanguage%7D%7D&partner=tcl_tv_plus&livestream=1&connection=wifi&version=12.5&id=174&platform=html5&slated_vod=0&streaming_format=hls&vid=a.m3u8
 #EXTINF:-1 tvg-logo="https://is.gd/1fFtHR" group-title="Variedades",Veja+
 https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_h265.m3u8?wowzasessionid=@iprtlk
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0cq0BPp.png" group-title="General",Canal Sete
+http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="Entertainment",Chroma TV
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" group-title="General",Cinturao Verde
+https://play.redecinturaoverde.com.br/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="General",Conexao TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NF6PL8O.png" group-title="General",Fala Litoral
+https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7q2BmNc.png" group-title="Religious",Fonte TV
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+#EXTINF:-1 tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" group-title="General",MBC Brasil TV
+https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IK3F9Uq.png" group-title="Undefined",Nova Era TV
+http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uxefHY3.png" group-title="General",TV Comunitaria
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lgCRX7q.png" group-title="General",TV Mais Marica
+https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QFE6TiV.png" group-title="General",TV Passo Fundo
+https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PExKWNv.png" group-title="Religious",TV Terceiro Anjo
+https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TZF55f9.png" group-title="Entertainment",TV Vicosa
+http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/N0TvAFz.png" group-title="Culture;Education",Unisul TV
+https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",5Gold
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",5Live
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",5Max
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",5Plus
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",5Sport 4K
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports",5Sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IQtAKIa.png" group-title="Sports",5Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="Sports",30A Golf Kingdom
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="Sports",A Spor SD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports",ACC Digital Network
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="Sports",ACC Network
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Sports",ACI Sport TV SD
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="Sports",ACL Cornhole TV
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+#EXTINF:-1 tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="News;Sports",Africa 24 Sport
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Sports",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vhMPYIW.png" group-title="Sports",Alfa Sport
+https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145" group-title="Sports",AntenaPlay Events
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-title="Sports",AntenaSport
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954" group-title="Sports",Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2qf67zW.png" group-title="Sports",Arena Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_arenasport/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/csv6YsL.png" group-title="Sports",Arena Sport 1 Premium
+http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vhWLdkJ_3C0RZgs4W19uhl8S3kU0l__4SxERjFMDgcT6
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Yq3Jf19.png" group-title="Sports",Arena Sport 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m1.png" group-title="Sports",Arena Sport Premium M1
+http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgIFxl-Ch6B37eGpkVDb28
+#EXTINF:-1 tvg-logo="https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m2.png" group-title="Sports",Arena Sport Premium M2
+http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4
+#EXTINF:-1 tvg-logo="https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m3.png" group-title="Sports",Arena Sport Premium M3
+http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Sports",Arryadia
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Sports",AS3 Sport TV
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="Sports",Astrahan.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bPWFXkL.png" group-title="Sports",ATG Live
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MNw5cJH.jpg" group-title="Sports",Awapa Sports TV
+https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
+#EXTINF:-1 tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="Sports",Azteca Deportes Network
+http://38.194.226.190:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Sports",Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="Sports",Bahrain Sports 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Sports",Band Sports
+http://170.83.16.50/BAND_SPORTS/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sports",beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dWNbCyx.png" group-title="Sports",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Sports",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Sports",beIN SPORTS XTRA en Espanol
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="Sports",BEK Sports West
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Sports",Belarus-5
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Sports",Belarus-5 Internet
+https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports",Bellator MMA
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OI7kQzs.png" group-title="Sports",Betis TV
+https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Sports",Bicolor+
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Sports",Bicolor+ Premium 2
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-title="Sports",Bicolor+ Premium 3
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-title="Sports",Bicolor+ Premium
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports",Big Ten Network
+http://23.237.104.106:8080/USA_BTN/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports",Billiard TV
+https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/R1UjyfX.png" group-title="Sports",Boks TV
+http://31.148.48.15/Boks_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png" group-title="Sports",Brondby TV
+https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports",Canal Showsport
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="Sports",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sports",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports",Canal+ Sport 2 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="Sports",Canal+ Sport 3 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="Sports",Canal+ Sport 4 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="Sports",Canal+ Sport 5 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="Sports",Canal+ Sport 6 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="Sports",Canal+ Sport 7 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="Sports",Canal+ Sport 8 SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304" group-title="Sports",Canal+ Sport SK
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Sports",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Sports",CBS Sports Golazo Network
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/q8BENJg.png" group-title="Sports",CBS Sports HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="Sports",CCTV-5+
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZzV6JQp.png" group-title="Sports",CCTV-16 HD
+http://74.91.26.218:82/live/cctv16hd.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports",CCTV-Billiards
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports",CCTV-Golf & Tennis
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Sports",CCTV-Storm Football
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yU5LqTL.png" group-title="Sports",CDN Deportes
+https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Sports",Claro Sports
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="News;Sports",Club TV (Italy)
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Sports",Colimdo TV
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZPYK5jr.png" group-title="Sports",Combate
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
+#EXTINF:-1 tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Sports",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Sports",CRTV (Chile)
+https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DiIei9F.png" group-title="Sports",CRTV Sports and Entertainment SD
+#EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
+https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
