@@ -8,6 +8,9 @@ export const config = {
 
 const IPTVCOM_BR_URL = 'https://raw.githubusercontent.com/iptv-com/iptv/main/lists/brazil.m3u';
 const IPTVCOM_WORLD_URL = 'https://raw.githubusercontent.com/iptv-com/iptv/main/lists/world.m3u';
+const YUMEIRO_FREETV_URL = 'https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8';
+const YUMEIRO_CRESTSPORT_URL = 'https://raw.githubusercontent.com/abusaeeidx/CrestSport-IPTV-Collection/main/default.m3u';
+const YUMEIRO_BDXTV_URL = 'https://raw.githubusercontent.com/abusaeeidx/BDxTV/main/strmcntr.m3u';
 
 interface SourceEntry {
   url: string;
@@ -114,7 +117,7 @@ function parseFidalgoTxt(text: string): ChannelBlock[] {
   return out;
 }
 
-function parseIptvComM3u(text: string, defaultWorld: boolean): ChannelBlock[] {
+function parseIptvComM3u(text: string, defaultWorld: boolean, sourceLabel?: string, categoryOverride?: string): ChannelBlock[] {
   const out: ChannelBlock[] = [];
   let pendingInfo: string | null = null;
 
@@ -155,10 +158,10 @@ function parseIptvComM3u(text: string, defaultWorld: boolean): ChannelBlock[] {
       out.push({
         key,
         name: displayName,
-        category: mapCategory(group, !isBr),
+        category: categoryOverride ?? mapCategory(group, !isBr),
         logo,
         isWorld: !isBr,
-        sources: [{ url: line, name: isBr ? 'iptv-com BR' : 'iptv-com Mundo' }],
+        sources: [{ url: line, name: sourceLabel ?? (isBr ? 'iptv-com BR' : 'iptv-com Mundo') }],
       });
     }
   }
@@ -231,17 +234,23 @@ export async function buildUnifiedChannels(): Promise<{ blocks: ChannelBlock[]; 
   const iprtlTxt = readPublicFile('listas/canais/iprtl_extra.txt');
   const iptvcomLocalTxt = readPublicFile('listas/canais/iptvcom_extra.txt');
 
-  const [liveBrazilM3u, liveWorldM3u] = await Promise.all([
-    fetchTextWithTimeout(IPTVCOM_BR_URL, 7000),
-    fetchTextWithTimeout(IPTVCOM_WORLD_URL, 8000),
+  const [liveBrazilM3u, liveWorldM3u, yumeiroFreeTv, yumeiroCrestSport, yumeiroBdxtv] = await Promise.all([
+    fetchTextWithTimeout(IPTVCOM_BR_URL, 5500),
+    fetchTextWithTimeout(IPTVCOM_WORLD_URL, 6000),
+    fetchTextWithTimeout(YUMEIRO_FREETV_URL, 5000),
+    fetchTextWithTimeout(YUMEIRO_CRESTSPORT_URL, 4500),
+    fetchTextWithTimeout(YUMEIRO_BDXTV_URL, 4500),
   ]);
 
   const primaryBlocks = parseFidalgoTxt(baseTxt);
   const extraBlocks = [
     ...parseFidalgoTxt(iprtlTxt),
-    ...(liveBrazilM3u ? parseIptvComM3u(liveBrazilM3u, false) : []),
+    ...(liveBrazilM3u ? parseIptvComM3u(liveBrazilM3u, false, 'iptv-com BR') : []),
     ...parseFidalgoTxt(iptvcomLocalTxt),
-    ...(liveWorldM3u ? parseIptvComM3u(liveWorldM3u, true) : []),
+    ...(yumeiroCrestSport ? parseIptvComM3u(yumeiroCrestSport, true, 'Yumeiro Sports', 'Esportes · Yumeiro').slice(0, 120) : []),
+    ...(yumeiroBdxtv ? parseIptvComM3u(yumeiroBdxtv, true, 'Yumeiro Eventos', 'Esportes · Yumeiro').slice(0, 80) : []),
+    ...(liveWorldM3u ? parseIptvComM3u(liveWorldM3u, true, 'iptv-com Mundo') : []),
+    ...(yumeiroFreeTv ? parseIptvComM3u(yumeiroFreeTv, true, 'Yumeiro Free-TV').slice(0, 350) : []),
   ];
 
   const byKey = new Map<string, ChannelBlock>();
