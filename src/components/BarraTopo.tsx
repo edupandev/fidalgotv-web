@@ -38,7 +38,7 @@ const ABAS: Aba[] = [
   { rota: '/doramas', rotulo: 'Doramas', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M12 21s-6.5-4.2-8.5-8A5 5 0 0 1 12 7a5 5 0 0 1 8.5 6c-2 3.8-8.5 8-8.5 8Z" /></svg> },
   { rota: '/favoritos', rotulo: 'Favoritos', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /></svg> },
   { rota: '/radios', rotulo: 'Rádios', icone: <svg viewBox="0 0 24 24" {...tr}><rect x="3" y="8" width="18" height="12" rx="2" /><circle cx="15" cy="14" r="3" /><path d="M7 12h3M7 16h3M5 8l11-5" /></svg> },
-  { rota: '/addons', rotulo: 'Nuvio Addons', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" /><circle cx="12" cy="12" r="3" /></svg> },
+  { rota: '/addons', rotulo: 'Addons', icone: <svg viewBox="0 0 24 24" {...tr}><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" /><circle cx="12" cy="12" r="3" /></svg> },
   {
     rota: '/instalar',
     rotulo: 'Na TV',

@@ -123,9 +123,11 @@ html:not(.vn-claro) .vn .vn-fundo-veu {
 }
 
 html:not(.vn-claro) .barra-topo {
-  width: min(1320px, calc(100vw - 28px)) !important;
-  height: 54px !important;
+  width: min(1390px, calc(100vw - 20px)) !important;
+  height: 52px !important;
   top: 12px !important;
+  gap: 8px !important;
+  padding: 0 8px 0 10px !important;
   border-radius: 999px !important;
   background: rgba(20, 20, 24, 0.80) !important;
   border: 1px solid rgba(255, 255, 255, 0.13) !important;
@@ -144,10 +146,51 @@ html:not(.vn-claro) .barra-abas {
 html:not(.vn-claro) .barra-abas::-webkit-scrollbar { display: none; }
 
 html:not(.vn-claro) .barra-abas button {
-  color: rgba(244, 244, 246, 0.68) !important;
+  color: rgba(244, 244, 246, 0.72) !important;
   border-radius: 999px !important;
-  padding: 0 11px !important;
-  font-size: 0.82rem !important;
+  padding: 0 9px !important;
+  gap: 5px !important;
+  font-size: 0.78rem !important;
+}
+
+html:not(.vn-claro) .barra-abas button svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* Alto contraste garantido em /busca, /favoritos, /eventos, /radios e /ajustes (sobrescreve leitura.css) */
+html:not(.vn-claro) :is(.tela-titulo, .grade-titulo, .fileira-topo h2, .fileira h2, .cartao-capa strong, .cartao-largo strong, .cartao-largo-titulo, .tela-vazio h2) {
+  color: #F4F4F6 !important;
+}
+
+html:not(.vn-claro) :is(.cartao-capa span, .cartao-largo span, .cartao-largo small, .tela-vazio p) {
+  color: #C4C4CC !important;
+}
+
+html:not(.vn-claro) .campo-busca {
+  background: rgba(22, 22, 27, 0.90) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+
+html:not(.vn-claro) .campo-busca input {
+  color: #F4F4F6 !important;
+  caret-color: var(--yu-accent) !important;
+}
+
+html:not(.vn-claro) .campo-busca input::placeholder {
+  color: #8F8F99 !important;
+}
+
+html:not(.vn-claro) .campo-busca svg {
+  color: var(--yu-accent) !important;
+}
+
+html:not(.vn-claro) .pilulas button {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #F4F4F6 !important;
 }
 
 html:not(.vn-claro) .barra-abas button:hover {
