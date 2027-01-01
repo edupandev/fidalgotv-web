@@ -70,8 +70,9 @@ async function doMonitor(): Promise<unknown> {
 }
 
 interface Placar {
-    casa: string; fora: string; casaLogo: string; foraLogo: string; ligaLogo: string;
+    casa: string; fora: string; casaLogo: string; foraLogo: string; liga: string; ligaLogo: string;
     inicio: number; estado: string; golsCasa: string; golsFora: string; tempo: string;
+    canalDica: string;
 }
 
 /** O que a agenda da embedtv traz de cada jogo (só o que é lido aqui). */
@@ -183,9 +184,16 @@ function lerAgenda(arr: unknown, canais: Channel[]): Jogo[] {
     return jogos;
 }
 
-function lerEspn(bruto: unknown): Placar[] {
-    const dados = bruto as PlacarEspn | null;
-    const ligaLogo = dados?.leagues?.[0]?.logos?.[0]?.href ?? '';
+function lerEspn(bruto: unknown, ligaSlug = ''): Placar[] {
+    const dados = bruto as (PlacarEspn & { leagues?: { name?: string; shortName?: string; logos?: { href?: string }[] }[] }) | null;
+    const ligaInfo = dados?.leagues?.[0];
+    const ligaLogo = ligaInfo?.logos?.[0]?.href ?? '';
+    const liga = ligaInfo?.shortName || ligaInfo?.name || ligaSlug.split('/').pop() || 'Esportes';
+    const canalDica = /bra\.1|bra\.2|copa_do_brazil/i.test(ligaSlug) ? 'premiere|sportv|globo'
+        : /libertadores|sudamericana|eng\.1|esp\.1|ita\.1|ger\.1|nba|nfl|mlb|nhl/i.test(ligaSlug) ? 'espn|disney|star'
+        : /champions|europa/i.test(ligaSlug) ? 'tnt|max|space|espn'
+        : /ufc|mma/i.test(ligaSlug) ? 'combate|ufc|espn'
+        : 'sportv|espn|premiere|tnt|bandsports|sport';
     const saida: Placar[] = [];
     for (const ev of dados?.events ?? []) {
         const comps: Competidor[] = ev?.competitions?.[0]?.competitors ?? [];
@@ -197,12 +205,20 @@ function lerEspn(bruto: unknown): Placar[] {
         saida.push({
             casa: casa.team?.name ?? '', fora: fora.team?.name ?? '',
             casaLogo: casa.team?.logo ?? '', foraLogo: fora.team?.logo ?? '',
-            ligaLogo, inicio: new Date(ev.date ?? '').getTime() || 0, estado,
+            liga, ligaLogo, inicio: new Date(ev.date ?? '').getTime() || 0, estado,
             golsCasa: casa.score ?? '', golsFora: fora.score ?? '',
             tempo: estado === 'in' ? status?.shortDetail ?? '' : '',
+            canalDica,
         });
     }
     return saida;
+}
+
+function escolherCanalEsporte(dica: string, canais: Channel[]): Channel | undefined {
+    const esportes = canais.filter(c => /esporte|sport|futebol|luta/i.test(c.category || ''));
+    const pool = esportes.length > 0 ? esportes : canais;
+    const re = new RegExp(dica, 'i');
+    return pool.find(c => re.test(c.name)) ?? esportes[0] ?? canais[0];
 }
 
 /** Só palavras inteiras de sigla saem: "Palmeiras" e "SE Palmeiras" casam. */
@@ -218,35 +234,28 @@ function mesmoTime(a: string, b: string): boolean {
     return x === y || (x.length >= 4 && y.includes(x)) || (y.length >= 4 && x.includes(y));
 }
 
-/** null quando a agenda não veio. */
+/** null apenas quando nenhuma fonte (agenda, monitor nem ESPN) respondeu. */
 export async function buscarJogos(canais: Channel[]): Promise<Jogo[] | null> {
     const [agenda, streaming, ...placares] = await Promise.all([
         buscarAgendaPrincipal(),
         doMonitor(),
-        ...ESPN.map(l => json(`https://site.api.espn.com/apis/site/v2/sports/${l}/scoreboard`)),
+        ...ESPN.map(l => json(`https://site.api.espn.com/apis/site/v2/sports/${l}/scoreboard`).then(d => ({ l, d }))),
     ]);
-    // A função do site devolve {error} quando a embedtv falha; aí a tela segue só
-    // com os jogos do monitor, e some apenas se as duas caírem.
-    if (!Array.isArray(agenda) && !Array.isArray(streaming)) return null;
-    const espn = placares.filter(Boolean).flatMap(lerEspn);
+    const espn = placares.filter(x => Boolean(x.d)).flatMap(x => lerEspn(x.d, x.l));
+    if (!Array.isArray(agenda) && !Array.isArray(streaming) && espn.length === 0) return null;
+
     const daEmbed = Array.isArray(agenda) ? lerAgenda(agenda, canais) : [];
-    // Jogo do monitor que a embedtv já tem (mesmos times, começo a menos de
-    // meia hora) não entra de novo.
     const extras = lerAgenda(streaming, canais).filter(x => !daEmbed.some(e =>
         Math.abs(e.inicio - x.inicio) < HORA / 2 &&
         ((mesmoTime(e.casa, x.casa) && mesmoTime(e.fora, x.fora)) ||
             (mesmoTime(e.casa, x.fora) && mesmoTime(e.fora, x.casa)))));
-    return [...daEmbed, ...extras].map(jogo => {
-        // O mesmo jogo na ESPN: mesmos times (em qualquer ordem) e começo
-        // a menos de quatro horas um do outro.
+
+    const combinados = [...daEmbed, ...extras].map(jogo => {
         const par = espn.find(e =>
             Math.abs(e.inicio - jogo.inicio) < 4 * HORA &&
             ((mesmoTime(e.casa, jogo.casa) && mesmoTime(e.fora, jogo.fora)) ||
                 (mesmoTime(e.casa, jogo.fora) && mesmoTime(e.fora, jogo.casa))));
         if (!par) return jogo;
-        // A ESPN pode listar os times na ordem inversa da agenda: aí o escudo
-        // e os gols dela vão para o outro lado, senão o time mostrado ganha o
-        // escudo do adversário e o placar sai invertido.
         const invertido = !(mesmoTime(par.casa, jogo.casa) && mesmoTime(par.fora, jogo.fora));
         const [logoCasa, logoFora] = invertido ? [par.foraLogo, par.casaLogo] : [par.casaLogo, par.foraLogo];
         const [golsCasa, golsFora] = invertido ? [par.golsFora, par.golsCasa] : [par.golsCasa, par.golsFora];
@@ -260,4 +269,33 @@ export async function buscarJogos(canais: Channel[]): Promise<Jogo[] | null> {
             tempo: par.tempo,
         };
     });
+
+    // Complementa com os jogos reais da ESPN que não vieram da embedtv (garante que
+    // a aba Esportes/Eventos sempre funcione mesmo quando embedtv estiver fora do ar).
+    for (const p of espn) {
+        if (!p.inicio || p.estado === 'post') continue;
+        const jaExiste = combinados.some(j =>
+            Math.abs(j.inicio - p.inicio) < 4 * HORA &&
+            ((mesmoTime(j.casa, p.casa) && mesmoTime(j.fora, p.fora)) ||
+                (mesmoTime(j.casa, p.fora) && mesmoTime(j.fora, p.casa))));
+        if (jaExiste) continue;
+        const canal = escolherCanalEsporte(p.canalDica, canais);
+        if (!canal) continue;
+        combinados.push({
+            casa: p.casa,
+            fora: p.fora,
+            casaLogo: p.casaLogo,
+            foraLogo: p.foraLogo,
+            liga: p.liga,
+            ligaLogo: p.ligaLogo,
+            inicio: p.inicio,
+            fim: p.inicio + 2.5 * HORA,
+            canal,
+            estado: p.estado,
+            placar: p.estado === 'pre' ? '' : `${p.golsCasa} x ${p.golsFora}`,
+            tempo: p.tempo,
+        });
+    }
+
+    return combinados;
 }

@@ -4,10 +4,10 @@
  * escudos, placar e o canal — a mesma tela do Mac e da TV Box. Clicar abre o
  * canal ao vivo. Com a tela aberta, atualiza a cada minuto.
  */
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { BarraTopo } from '../components/BarraTopo';
-import { Fileira, Heroi, SemLista, type Destaque } from '../components/Telas';
+import { CartaoLargo, Fileira, Heroi, SemLista, type Destaque } from '../components/Telas';
 import { useCanais } from '../hooks/useCanais';
 import { useListas } from '../services/listas';
 import { acabou, aoVivo, buscarJogos, type Jogo } from '../services/eventos';
@@ -86,16 +86,29 @@ export function Eventos() {
   const [agora, setAgora] = useState(Date.now);
   const [sob, setSob] = useState<Jogo | null>(null);
 
+  const temJogosRef = useRef(false);
+
   // Canal adulto não entra na agenda.
   const abertos = useMemo(
     () => canais.filter((c) => c.category !== 'Adulto' && c.category !== 'ADULTOS'), [canais]);
+
+  const canaisEsportes = useMemo(
+    () => abertos.filter((c) => /esporte|sport|futebol|luta|combate|premiere|espn/i.test(`${c.category} ${c.name}`)).slice(0, 40),
+    [abertos],
+  );
 
   const carregar = useCallback(async () => {
     if (!abertos.length) return;
     const lista = await buscarJogos(abertos).catch(() => null);
     setAgora(Date.now());
-    if (lista) { setJogos(lista); setFalhou(false); } else if (!jogos) setFalhou(true);
-  }, [abertos, jogos]);
+    if (lista) {
+      temJogosRef.current = true;
+      setJogos(lista);
+      setFalhou(false);
+    } else if (!temJogosRef.current) {
+      setFalhou(true);
+    }
+  }, [abertos]);
 
   useEffect(() => {
     const primeira = window.setTimeout(() => void carregar(), 0);
@@ -129,12 +142,12 @@ export function Eventos() {
       <BarraTopo />
       <Heroi item={destaque} />
       {!link && <SemLista tipo="eventos" />}
-      {link && jogos === null && !falhou && <p className="tela-vazio">Buscando os jogos…</p>}
-      {falhou && (
+      {link && jogos === null && !falhou && <p className="tela-vazio">Buscando os jogos e canais esportivos…</p>}
+      {falhou && canaisEsportes.length === 0 && (
         <div className="tela-vazio"><h2>Não deu para carregar os jogos</h2>
           <p>Confira a conexão; a tela tenta de novo sozinha a cada minuto.</p></div>
       )}
-      {jogos !== null && total === 0 && (
+      {jogos !== null && total === 0 && canaisEsportes.length === 0 && (
         <div className="tela-vazio"><h2>Nenhum jogo agora</h2>
           <p>Só aparecem jogos que passam em algum canal da lista.</p></div>
       )}
@@ -146,6 +159,20 @@ export function Eventos() {
           ))}
         </Fileira>
       ))}
+      {canaisEsportes.length > 0 && (
+        <Fileira titulo={`Canais de Esportes ao vivo (${canaisEsportes.length})`} aoVerTodos={() => navigate('/tv')} rotuloVerTodos="Abrir TV ao vivo">
+          {canaisEsportes.map((c) => (
+            <CartaoLargo
+              key={c.id}
+              titulo={c.name}
+              linha={c.category || 'Esportes'}
+              logo={c.logo}
+              selo="AO VIVO"
+              aoAbrir={() => navigate(`/tv/${c.id}`)}
+            />
+          ))}
+        </Fileira>
+      )}
     </div>
   );
 }
